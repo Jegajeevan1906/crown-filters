@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+@import "@fontsource/manrope/800.css";
+
+@theme {
+  --color-ocean: #073B5C;
+  --color-royal: #1261A0;
+  --color-aqua: #36BFD0;
+  --color-cyan-water: #80DDE5;
+  --color-ice: #F3F8FA;
+  --color-slate: #64748B;
+  --color-charcoal: #172B3A;
+  --color-silver: #DCE7ED;
+
+  --font-heading: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: #172B3A;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: #073B5C;
+    letter-spacing: -0.02em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle water-inspired micro-interactions & reveal */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(6px); }
+}
+
+@keyframes ripplePulse {
+  0% { transform: scale(0.95); opacity: 0.65; }
+  70% { transform: scale(1.15); opacity: 0; }
+  100% { transform: scale(1.15); opacity: 0; }
+}
+
+.animate-scroll-cue {
+  animation: floatSlow 2.6s ease-in-out infinite;
+}
+
+.animate-water-ripple {
+  animation: ripplePulse 2.8s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
+
+/* Editorial card border and elevation system */
+.crown-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7ED;
+  border-radius: 0.625rem;
+  box-shadow: 0 1px 2px rgba(7, 59, 92, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.crown-card:hover {
+  border-color: #80DDE5;
+  box-shadow: 0 10px 26px -8px rgba(7, 59, 92, 0.09);
+}
+
+/* Scroll reveal helper */
+.reveal-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
