@@ -61,7 +61,7 @@ export function BrandsPage({ onEnquireBrand }: BrandsPageProps) {
               </p>
             </div>
             <Link
-              to="/find-your-filter"
+              to="/find-your-filter#water-source"
               className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#073B5C] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#1261A0]"
             >
               Find My Filter

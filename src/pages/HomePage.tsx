@@ -141,7 +141,7 @@ export function HomePage({
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-3.5">
                 <Link
-                  to="/find-your-filter"
+                  to="/find-your-filter#water-source"
                   className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-[#073B5C] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1261A0] sm:w-auto"
                 >
                   Find Your Perfect Filter
@@ -183,13 +183,13 @@ export function HomePage({
                     <span className="font-bold text-[#073B5C]">Crown Filters</span> &mdash;
                     Understand the water. Understand the need.
                   </p>
-                  <a
-                    href="#find-filter-section"
-                    aria-label="Scroll to interactive filter assessment"
+                  <Link
+                    to="/find-your-filter#water-source"
+                    aria-label="Open interactive filter assessment at Step 1"
                     className="animate-scroll-cue inline-flex items-center gap-1 text-xs font-semibold text-[#1261A0]"
                   >
                     Assess <ArrowDown className="h-3.5 w-3.5" />
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -437,7 +437,7 @@ export function HomePage({
             </div>
             <div className="flex flex-wrap gap-3">
               <Link
-                to="/find-your-filter"
+                to="/find-your-filter#water-source"
                 className="rounded-lg bg-[#073B5C] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#1261A0]"
               >
                 Find My Filter

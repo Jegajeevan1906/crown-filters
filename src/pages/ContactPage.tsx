@@ -129,7 +129,7 @@ export function ContactPage() {
                     Message on WhatsApp
                   </a>
                   <Link
-                    to="/find-your-filter"
+                    to="/find-your-filter#water-source"
                     className="flex flex-1 items-center justify-center gap-2 rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] px-5 py-3 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0]"
                   >
                     Find Your Filter

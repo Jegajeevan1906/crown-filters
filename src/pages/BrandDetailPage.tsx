@@ -163,7 +163,7 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
                   Ask on WhatsApp
                 </a>
                 <Link
-                  to="/find-your-filter"
+                  to="/find-your-filter#water-source"
                   className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCE7ED] px-5 py-3 text-sm font-semibold text-[#172B3A] hover:bg-[#F3F8FA]"
                 >
                   Find My Filter <ArrowRight className="h-4 w-4" />

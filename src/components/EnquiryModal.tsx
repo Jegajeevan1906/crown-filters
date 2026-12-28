@@ -36,14 +36,39 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
 
   useEffect(() => {
     if (!isOpen) return;
+
+    const htmlEl = document.documentElement;
+    const bodyEl = document.body;
+    const prevHtmlOverflow = htmlEl.style.overflow;
+    const prevBodyOverflow = bodyEl.style.overflow;
+    htmlEl.style.overflow = 'hidden';
+    bodyEl.style.overflow = 'hidden';
+
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    return () => {
+      htmlEl.style.overflow = prevHtmlOverflow;
+      bodyEl.style.overflow = prevBodyOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
   }, [isOpen, onClose]);
 
   if (!isOpen || !context) return null;
+
+  const buildConsultationWhatsAppMessage = () => {
+    const lines = [
+      `Hello Crown Filters, I would like a consultation (${context.preselectedItem || context.subject}):`,
+      name.trim() ? `Name: ${name.trim()}` : '',
+      phone.trim() ? `Mobile: ${phone.trim()}` : '',
+      `Bengaluru Locality / PIN: ${area.trim() || 'To be shared'}`,
+      `Water Source: ${waterSource}`,
+      notes.trim() ? `Requirement Notes: ${notes.trim()}` : '',
+    ].filter(Boolean);
+
+    return lines.join('\n');
+  };
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -58,6 +83,11 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
     }
     setError('');
     setSubmitting(true);
+
+    // Send filled consultation details straight to registered WhatsApp number synchronously on submit
+    const whatsAppUrl = buildWhatsAppLink(buildConsultationWhatsAppMessage());
+    window.open(whatsAppUrl, '_blank', 'noopener,noreferrer');
+    trackConversionEvent('whatsapp_click', { label: 'enquiry_modal_submit_redirect' });
 
     try {
       const submissionType =
@@ -97,11 +127,11 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
     }
   };
 
-  const whatsappMessage = `Hello Crown Filters, I would like a consultation regarding ${context.preselectedItem || context.subject}. My locality in Bengaluru is ${area || 'to be shared'}.`;
+  const whatsappMessage = buildConsultationWhatsAppMessage();
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#073B5C]/55 p-4 backdrop-blur-[2px]"
+      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto overscroll-contain bg-[#073B5C]/55 p-4 backdrop-blur-[2px]"
       role="dialog"
       aria-modal="true"
       aria-labelledby="enquiry-modal-title"
@@ -129,12 +159,12 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
               id="enquiry-modal-title"
               className="font-serif text-xl font-bold text-[#073B5C]"
             >
-              Consultation Request Received
+              Consultation Ready on WhatsApp
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
               Reference <span className="font-semibold text-[#073B5C]">{receipt.referenceId}</span>
-              . We will review your water source and requirement details rather than sending a
-              generic quote.
+              . Your details are formatted for our registered WhatsApp number (+91 89197 29694). If
+              WhatsApp did not open automatically, click below.
             </p>
             <div className="mt-4 rounded-lg border border-[#DCE7ED] bg-[#F3F8FA] p-3.5 text-xs text-[#64748B]">
               Storage environment:{' '}
@@ -155,7 +185,7 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
                 className="inline-flex items-center gap-2 rounded-lg bg-[#073B5C] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#1261A0]"
               >
                 <MessageCircle className="h-4 w-4" />
-                Chat on WhatsApp
+                Send / Reopen Message on WhatsApp
               </a>
               <button
                 type="button"
@@ -178,7 +208,8 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
               {context.subject}
             </h3>
             <p className="mt-1.5 text-sm text-[#64748B]">
-              Share a few practical details so our water team can come prepared to listen first.
+              Share a few practical details and submit to send directly to our WhatsApp desk (+91
+              89197 29694).
             </p>
 
             <form onSubmit={handleSubmit} className="mt-5 space-y-4">
@@ -265,9 +296,10 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="inline-flex items-center justify-center rounded-lg bg-[#073B5C] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#1261A0] disabled:opacity-60"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#073B5C] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#1261A0] disabled:opacity-60"
                 >
-                  {submitting ? 'Submitting...' : 'Request Consultation'}
+                  <MessageCircle className="h-4 w-4 text-[#80DDE5]" />
+                  {submitting ? 'Submitting...' : 'Submit & Send via WhatsApp'}
                 </button>
                 <a
                   href={buildWhatsAppLink(whatsappMessage)}
@@ -289,4 +321,3 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
     </div>
   );
 }
-

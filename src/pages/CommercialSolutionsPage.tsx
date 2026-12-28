@@ -62,6 +62,22 @@ export function CommercialSolutionsPage() {
     { name: 'Commercial Solutions', path: '/commercial-solutions' },
   ];
 
+  const buildCommercialWhatsAppMessage = () =>
+    [
+      'Hello Crown Filters, I would like a commercial water treatment consultation:',
+      `Company Name: ${companyName.trim()}`,
+      `Contact Person: ${contactPerson.trim()}`,
+      `Phone: ${phone.trim()}`,
+      email.trim() ? `Email: ${email.trim()}` : '',
+      `Industry: ${industry}`,
+      requiredCapacity.trim() ? `Required Capacity: ${requiredCapacity.trim()}` : '',
+      dailyConsumption.trim() ? `Daily Consumption: ${dailyConsumption.trim()}` : '',
+      location.trim() ? `Location: ${location.trim()}` : '',
+      requirements.trim() ? `Additional Requirements: ${requirements.trim()}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     if (!companyName.trim() || !contactPerson.trim() || phone.replace(/\D/g, '').length < 10) {
@@ -71,6 +87,11 @@ export function CommercialSolutionsPage() {
 
     setError('');
     setSubmitting(true);
+
+    // Send filled commercial enquiry directly to registered WhatsApp number synchronously on submit
+    window.open(buildWhatsAppLink(buildCommercialWhatsAppMessage()), '_blank', 'noopener,noreferrer');
+    trackConversionEvent('whatsapp_click', { label: 'commercial_submit_redirect' });
+
     try {
       const result = await submitCrownForm('commercial_enquiry', {
         companyName: companyName.trim(),
@@ -231,20 +252,36 @@ export function CommercialSolutionsPage() {
                   <p className="mt-2 text-sm text-[#64748B]">
                     Reference ID:{' '}
                     <span className="font-semibold text-[#073B5C]">{receipt.referenceId}</span>.
-                    Our consultation desk will review your operational details and water
-                    parameters before preparing recommendations.
+                    Your commercial details are formatted for our registered WhatsApp number (+91
+                    89197 29694). If WhatsApp did not open automatically, use the button below.
                   </p>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setReceipt(null);
-                      setCompanyName('');
-                      setRequirements('');
-                    }}
-                    className="mt-5 rounded-lg border border-[#DCE7ED] px-4 py-2 text-xs font-semibold text-[#073B5C] hover:bg-[#F3F8FA]"
-                  >
-                    Submit Another Enquiry
-                  </button>
+                  <div className="mt-5 flex flex-wrap gap-3">
+                    <a
+                      href={buildWhatsAppLink(buildCommercialWhatsAppMessage())}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() =>
+                        trackConversionEvent('whatsapp_click', {
+                          label: 'commercial_receipt_whatsapp',
+                        })
+                      }
+                      className="inline-flex items-center gap-2 rounded-lg bg-[#073B5C] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#1261A0]"
+                    >
+                      <MessageCircle className="h-4 w-4 text-[#80DDE5]" />
+                      Send / Reopen Message on WhatsApp
+                    </a>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setReceipt(null);
+                        setCompanyName('');
+                        setRequirements('');
+                      }}
+                      className="rounded-lg border border-[#DCE7ED] px-4 py-2.5 text-xs font-semibold text-[#073B5C] hover:bg-[#F3F8FA]"
+                    >
+                      Submit Another Enquiry
+                    </button>
+                  </div>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4">

@@ -1,4 +1,5 @@
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
+import { useLocation } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowRight,
@@ -97,14 +98,30 @@ const STEP_LABELS = [
 
 interface FilterFinderWizardProps {
   compactHeading?: boolean;
+  stepAnchorId?: string;
+  resetOnHashTarget?: boolean;
 }
 
-export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizardProps) {
+export function FilterFinderWizard({
+  compactHeading = false,
+  stepAnchorId,
+  resetOnHashTarget = false,
+}: FilterFinderWizardProps) {
   const [step, setStep] = useState(1);
   const [form, setForm] = useState<FilterQuestionnaireState>(INITIAL_STATE);
   const [error, setError] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [receipt, setReceipt] = useState<SubmissionResult | null>(null);
+  const location = useLocation();
+
+  useEffect(() => {
+    if (!resetOnHashTarget || !stepAnchorId) return;
+    if (location.hash === `#${stepAnchorId}`) {
+      setStep(1);
+      setReceipt(null);
+      setError('');
+    }
+  }, [resetOnHashTarget, stepAnchorId, location.pathname, location.hash, location.key]);
 
   const commercial = isCommercialUsage(form.usagePlace) || form.requirement === 'commercial_ro';
   const guidance = buildPreliminaryGuidance(form);
@@ -248,32 +265,26 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
   return (
     <div className="crown-surface rounded-xl border border-[#C6DAEA] shadow-[0_14px_40px_-16px_rgba(7,59,92,0.14)]">
       {/* Top progress header */}
-      <div className="border-b border-[#C6DAEA] bg-[#D5E5F2]/80 px-5 py-5 sm:px-8">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
-              <Droplets className="h-3.5 w-3.5 text-[#36BFD0]" />
-              Interactive Water Assessment
-            </span>
-            {compactHeading ? (
-              <h3 className="mt-1 font-serif text-xl font-bold text-[#073B5C] sm:text-2xl">
-                Before we recommend a filter, we would like to understand your water.
-              </h3>
-            ) : (
-              <h2 className="mt-1 font-serif text-xl font-bold text-[#073B5C] sm:text-2xl">
-                Before we recommend a filter, we would like to understand your water.
-              </h2>
-            )}
-          </div>
+      <div className="border-b border-[#C6DAEA] bg-[#D5E5F2]/80 px-4 py-3.5 sm:px-8 sm:py-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
+            <Droplets className="h-3.5 w-3.5 text-[#36BFD0]" />
+            Interactive Water Assessment
+          </span>
           {!receipt && (
             <div className="shrink-0 text-xs font-semibold text-[#073B5C]">
               Step {step} of 6 &mdash; {STEP_LABELS[step - 1]}
             </div>
           )}
         </div>
+        {!compactHeading && (
+          <p className="mt-1 font-serif text-sm font-medium text-[#172B3A]">
+            Before we recommend a filter, we would like to understand your water.
+          </p>
+        )}
 
         {/* 6-step bar */}
-        <div className="mt-4 grid grid-cols-6 gap-1.5" aria-label="Questionnaire progress">
+        <div className="mt-3 grid grid-cols-6 gap-1.5" aria-label="Questionnaire progress">
           {STEP_LABELS.map((label, idx) => {
             const stepNum = idx + 1;
             const active = stepNum === step && !receipt;
@@ -375,7 +386,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
             </div>
           </div>
         ) : (
-          <div className="transition-all duration-200">
+          <div id={stepAnchorId} className="scroll-mt-[84px] transition-all duration-200">
             {/* STEP 1 */}
             {step === 1 && (
               <div>

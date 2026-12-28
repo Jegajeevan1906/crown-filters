@@ -31,7 +31,7 @@ export function Footer() {
                 WhatsApp Consultation
               </a>
               <Link
-                to="/find-your-filter"
+                to="/find-your-filter#water-source"
                 className="inline-flex items-center rounded-lg bg-[#36BFD0] px-4 py-2 text-xs font-semibold text-[#073B5C] transition hover:bg-[#80DDE5]"
               >
                 Find Your Filter

@@ -160,7 +160,7 @@ export function NotFoundPage() {
               <ArrowLeft className="h-3.5 w-3.5" /> Back to Home
             </Link>
             <Link
-              to="/find-your-filter"
+              to="/find-your-filter#water-source"
               className="rounded-lg border border-[#DCE7ED] px-4 py-2.5 text-xs font-semibold text-[#073B5C] hover:bg-[#F3F8FA]"
             >
               Find Your Filter

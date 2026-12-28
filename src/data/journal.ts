@@ -52,7 +52,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         ],
       },
     ],
-    relatedServiceSlug: '/find-your-filter',
+    relatedServiceSlug: '/find-your-filter#water-source',
     relatedServiceLabel: 'Try Find Your Filter',
   },
   {
@@ -266,7 +266,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         ],
       },
     ],
-    relatedServiceSlug: '/find-your-filter',
+    relatedServiceSlug: '/find-your-filter#water-source',
     relatedServiceLabel: 'Start Water Questionnaire',
   },
 ];

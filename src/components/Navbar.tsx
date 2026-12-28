@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ChevronDown, Menu, MessageCircle, X } from 'lucide-react';
 import { buildWhatsAppLink } from '../config/business';
@@ -15,7 +15,7 @@ const NAV_LINKS = [
   { label: 'About Us', to: '/about' },
   { label: 'Our Services', to: '/services', hasServicesDropdown: true },
   { label: 'Water Purifier Brands', to: '/brands' },
-  { label: 'Find Your Filter', to: '/find-your-filter' },
+  { label: 'Find Your Filter', to: '/find-your-filter#water-source' },
   { label: 'Commercial Solutions', to: '/commercial-solutions' },
   { label: 'Contact Us', to: '/contact' },
 ];
@@ -24,6 +24,8 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
+  const drawerRef = useRef<HTMLDivElement | null>(null);
+  const shouldRestoreScrollRef = useRef(true);
   const location = useLocation();
 
   useEffect(() => {
@@ -34,31 +36,135 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
   }, []);
 
   useEffect(() => {
+    shouldRestoreScrollRef.current = false;
     setMobileOpen(false);
     setServicesOpen(false);
-  }, [location.pathname]);
+  }, [location.pathname, location.hash, location.key]);
 
   useEffect(() => {
     if (!mobileOpen) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
+
+    shouldRestoreScrollRef.current = true;
+    const savedScrollY = window.scrollY;
+    const htmlEl = document.documentElement;
+    const bodyEl = document.body;
+
+    const prevHtmlOverflow = htmlEl.style.overflow;
+    const prevHtmlOverscroll = htmlEl.style.overscrollBehavior;
+    const prevBodyOverflow = bodyEl.style.overflow;
+    const prevBodyOverscroll = bodyEl.style.overscrollBehavior;
+    const prevBodyPosition = bodyEl.style.position;
+    const prevBodyTop = bodyEl.style.top;
+    const prevBodyLeft = bodyEl.style.left;
+    const prevBodyRight = bodyEl.style.right;
+    const prevBodyWidth = bodyEl.style.width;
+
+    htmlEl.style.overflow = 'hidden';
+    htmlEl.style.overscrollBehavior = 'none';
+    bodyEl.style.overflow = 'hidden';
+    bodyEl.style.overscrollBehavior = 'none';
+    bodyEl.style.position = 'fixed';
+    bodyEl.style.top = `-${savedScrollY}px`;
+    bodyEl.style.left = '0';
+    bodyEl.style.right = '0';
+    bodyEl.style.width = '100%';
+
+    let touchStartY = 0;
+
+    const onTouchStart = (e: TouchEvent) => {
+      if (e.touches.length === 1) {
+        touchStartY = e.touches[0].clientY;
+      }
+    };
+
+    const onTouchMove = (e: TouchEvent) => {
+      const drawer = drawerRef.current;
+      if (!drawer || !drawer.contains(e.target as Node)) {
+        e.preventDefault();
+        return;
+      }
+      const maxScroll = drawer.scrollHeight - drawer.clientHeight;
+      if (maxScroll <= 1) {
+        // Drawer fits completely in viewport — prevent touch-scroll chaining to page behind it
+        e.preventDefault();
+        return;
+      }
+      if (e.touches.length === 1) {
+        const deltaY = touchStartY - e.touches[0].clientY;
+        const atTop = drawer.scrollTop <= 0 && deltaY < 0;
+        const atBottom = drawer.scrollTop >= maxScroll - 1 && deltaY > 0;
+        if (atTop || atBottom) {
+          e.preventDefault();
+        }
+      }
+    };
+
+    const onWheel = (e: WheelEvent) => {
+      const drawer = drawerRef.current;
+      if (!drawer || !drawer.contains(e.target as Node)) {
+        e.preventDefault();
+        return;
+      }
+      const maxScroll = drawer.scrollHeight - drawer.clientHeight;
+      if (maxScroll <= 1) {
+        e.preventDefault();
+        return;
+      }
+      const atTop = drawer.scrollTop <= 0 && e.deltaY < 0;
+      const atBottom = drawer.scrollTop >= maxScroll - 1 && e.deltaY > 0;
+      if (atTop || atBottom) {
+        e.preventDefault();
+      }
+    };
+
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setMobileOpen(false);
     };
+
+    document.addEventListener('touchstart', onTouchStart, { passive: true });
+    document.addEventListener('touchmove', onTouchMove, { passive: false });
+    document.addEventListener('wheel', onWheel, { passive: false });
     window.addEventListener('keydown', onKey);
+
     return () => {
-      document.body.style.overflow = prevOverflow;
+      htmlEl.style.overflow = prevHtmlOverflow;
+      htmlEl.style.overscrollBehavior = prevHtmlOverscroll;
+      bodyEl.style.overflow = prevBodyOverflow;
+      bodyEl.style.overscrollBehavior = prevBodyOverscroll;
+      bodyEl.style.position = prevBodyPosition;
+      bodyEl.style.top = prevBodyTop;
+      bodyEl.style.left = prevBodyLeft;
+      bodyEl.style.right = prevBodyRight;
+      bodyEl.style.width = prevBodyWidth;
+      document.removeEventListener('touchstart', onTouchStart);
+      document.removeEventListener('touchmove', onTouchMove);
+      document.removeEventListener('wheel', onWheel);
       window.removeEventListener('keydown', onKey);
+      if (shouldRestoreScrollRef.current) {
+        window.scrollTo({ top: savedScrollY, left: 0, behavior: 'instant' });
+      }
     };
   }, [mobileOpen]);
+
+  const isNavItemActive = (to: string, routerActive: boolean) => {
+    if (to.startsWith('/find-your-filter')) {
+      return location.pathname === '/find-your-filter';
+    }
+    return routerActive;
+  };
+
+  const handleDrawerLinkClick = () => {
+    shouldRestoreScrollRef.current = false;
+    setMobileOpen(false);
+  };
 
   return (
     <>
       <header
-        className={`sticky top-0 z-40 w-full transition-all duration-200 ${
+        className={`fixed inset-x-0 top-0 z-40 w-full transition-shadow duration-200 ${
           scrolled
-            ? 'border-b border-[#BDD5E8] bg-[#DFECF7]/95 shadow-[0_6px_20px_-10px_rgba(7,59,92,0.14)]'
-            : 'border-b border-[#BDD5E8]/85 bg-[#DFECF7]/92'
+            ? 'border-b border-[#BDD5E8] bg-[#DFECF7] shadow-[0_6px_20px_-10px_rgba(7,59,92,0.16)]'
+            : 'border-b border-[#BDD5E8]/85 bg-[#DFECF7]'
         }`}
       >
         <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
@@ -81,7 +187,7 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
                       to={item.to}
                       className={({ isActive }) =>
                         `inline-flex items-center gap-1 rounded-md px-2.5 py-2 text-[14px] font-medium transition ${
-                          isActive
+                          isNavItemActive(item.to, isActive)
                             ? 'bg-[#EAF2F9] font-semibold text-[#073B5C]'
                             : 'text-[#172B3A] hover:bg-[#EAF2F9] hover:text-[#1261A0]'
                         }`
@@ -122,7 +228,7 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
                   to={item.to}
                   className={({ isActive }) =>
                     `rounded-md px-2.5 py-2 text-[14px] font-medium whitespace-nowrap transition ${
-                      isActive
+                      isNavItemActive(item.to, isActive)
                         ? 'bg-[#EAF2F9] font-semibold text-[#073B5C]'
                         : 'text-[#172B3A] hover:bg-[#EAF2F9] hover:text-[#1261A0]'
                     }`
@@ -169,17 +275,24 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
         </div>
       </header>
 
-      {/* Responsive mobile drawer rendered outside header so fixed positioning uses full viewport */}
+      {/* Fixed header height spacer */}
+      <div className="h-[74px] w-full shrink-0" aria-hidden="true" />
+
+      {/* Responsive mobile drawer rendered outside header with full body/html scroll lock */}
       {mobileOpen && (
-        <div className="fixed inset-x-0 top-[74px] bottom-0 z-50 overflow-y-auto border-t border-[#C6DAEA] bg-[#E2EEF7] px-4 pb-10 pt-4 xl:hidden">
+        <div
+          ref={drawerRef}
+          className="fixed inset-x-0 top-[74px] bottom-0 z-50 overflow-y-auto overscroll-contain touch-pan-y border-t border-[#C6DAEA] bg-[#E2EEF7] px-4 pb-10 pt-4 xl:hidden"
+        >
           <nav aria-label="Mobile navigation" className="flex flex-col space-y-1">
             {NAV_LINKS.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
+                onClick={handleDrawerLinkClick}
                 className={({ isActive }) =>
                   `rounded-lg px-3.5 py-3 text-base font-medium ${
-                    isActive
+                    isNavItemActive(item.to, isActive)
                       ? 'bg-[#EEF5FB] font-semibold text-[#073B5C]'
                       : 'text-[#172B3A] hover:bg-[#EEF5FB]'
                   }`
@@ -195,12 +308,14 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
               </p>
               <Link
                 to="/components"
+                onClick={handleDrawerLinkClick}
                 className="block rounded-lg px-3.5 py-2.5 text-sm font-medium text-[#172B3A] hover:bg-[#EEF5FB]"
               >
                 Filtration Components
               </Link>
               <Link
                 to="/water-journal"
+                onClick={handleDrawerLinkClick}
                 className="block rounded-lg px-3.5 py-2.5 text-sm font-medium text-[#172B3A] hover:bg-[#EEF5FB]"
               >
                 The Water Journal
