@@ -110,7 +110,15 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-[#36BFD0]" />
-                <span>{BUSINESS_CONFIG.contact.phoneDisplay}</span>
+                <a
+                  href={BUSINESS_CONFIG.contact.phoneHref}
+                  onClick={() =>
+                    trackConversionEvent('phone_call_click', { label: 'footer_phone' })
+                  }
+                  className="hover:text-white"
+                >
+                  {BUSINESS_CONFIG.contact.phoneDisplay}
+                </a>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-[#36BFD0]" />
@@ -137,7 +145,7 @@ export function Footer() {
             </p>
             <p className="text-[11px] text-[#DCE7ED]/70">
               Third-party brand names and logos remain the property of their respective owners.
-              Business address and phone placeholders remain editable pending final verification.
+              Business address and email placeholders remain editable pending final verification.
             </p>
           </div>
           <div className="flex flex-wrap gap-5 shrink-0">

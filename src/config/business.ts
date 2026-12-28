@@ -29,12 +29,12 @@ export const BUSINESS_CONFIG = {
   },
 
   contact: {
-    phoneDisplay: '+91 [Phone Number Pending Verification]',
-    phoneHref: 'tel:+910000000000',
-    phoneVerified: false,
-    whatsappNumber: '910000000000', // Replace with verified 12-digit E.164 WhatsApp number (without +)
-    whatsappDisplay: '+91 [WhatsApp Number Pending Verification]',
-    whatsappVerified: false,
+    phoneDisplay: '+91 89197 29694',
+    phoneHref: 'tel:+918919729694',
+    phoneVerified: true,
+    whatsappNumber: '918919729694',
+    whatsappDisplay: '+91 89197 29694',
+    whatsappVerified: true,
     whatsappDefaultMessage:
       'Hello Crown Filters, I would like to know more about your water purification solutions. Please help me understand which system would be suitable for my requirements.',
     emailDisplay: 'hello@crownfilters.in',

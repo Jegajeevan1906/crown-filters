@@ -60,14 +60,14 @@ export function ContactPage() {
                   <div className="flex items-start gap-3">
                     <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#1261A0]" />
                     <div>
-                      <dt className="font-semibold text-[#073B5C]">Phone (Placeholder)</dt>
-                      <dd className="mt-0.5 text-xs text-[#64748B]">
+                      <dt className="font-semibold text-[#073B5C]">Phone</dt>
+                      <dd className="mt-0.5 text-xs font-medium text-[#172B3A]">
                         <a
                           href={BUSINESS_CONFIG.contact.phoneHref}
                           onClick={() =>
                             trackConversionEvent('phone_call_click', { label: 'contact_page' })
                           }
-                          className="hover:text-[#073B5C]"
+                          className="hover:text-[#1261A0]"
                         >
                           {BUSINESS_CONFIG.contact.phoneDisplay}
                         </a>
@@ -78,9 +78,19 @@ export function ContactPage() {
                   <div className="flex items-start gap-3">
                     <MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#1261A0]" />
                     <div>
-                      <dt className="font-semibold text-[#073B5C]">WhatsApp (Placeholder)</dt>
-                      <dd className="mt-0.5 text-xs text-[#64748B]">
-                        {BUSINESS_CONFIG.contact.whatsappDisplay}
+                      <dt className="font-semibold text-[#073B5C]">WhatsApp</dt>
+                      <dd className="mt-0.5 text-xs font-medium text-[#172B3A]">
+                        <a
+                          href={buildWhatsAppLink()}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() =>
+                            trackConversionEvent('whatsapp_click', { label: 'contact_page_number' })
+                          }
+                          className="hover:text-[#1261A0]"
+                        >
+                          {BUSINESS_CONFIG.contact.whatsappDisplay}
+                        </a>
                       </dd>
                     </div>
                   </div>

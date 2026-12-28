@@ -160,6 +160,45 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
     setReceipt(null);
   };
 
+  const buildFullWhatsAppMessage = () => {
+    const sourceLabel =
+      WATER_SOURCES.find((s) => s.id === form.waterSource)?.label || 'Not specified';
+    const observationsLabel =
+      form.waterProblems
+        .map((p) => WATER_PROBLEMS.find((x) => x.id === p)?.label)
+        .filter(Boolean)
+        .join(', ') || 'Not specified';
+    const usageLabel =
+      USAGE_PLACES.find((u) => u.id === form.usagePlace)?.label || 'Not specified';
+    const requirementLabel =
+      REQUIREMENTS.find((r) => r.id === form.requirement)?.label || 'Not specified';
+    const capacityLabel = commercial
+      ? form.commercialNeedsAssessment
+        ? 'Needs expert capacity assessment'
+        : `${form.commercialDailyLitres || 'Not specified'} litres/day`
+      : HOUSEHOLD_SIZES.find((h) => h.id === form.householdSize)?.label || 'Not specified';
+    const prelimTechs = guidance.suggestedTechnologies.map((t) => t.name).join(', ');
+
+    const lines = [
+      'Hello Crown Filters, I submitted my Find Your Filter details:',
+      form.contactName.trim() ? `Name: ${form.contactName.trim()}` : '',
+      form.mobile.trim() ? `Mobile: ${form.mobile.trim()}` : '',
+      form.email.trim() ? `Email: ${form.email.trim()}` : '',
+      `Location / PIN: ${form.location.trim() || 'Bengaluru'}${form.pinCode.trim() ? ` - ${form.pinCode.trim()}` : ''}`,
+      `Water Source: ${sourceLabel}`,
+      `Observations: ${observationsLabel}`,
+      `Usage: ${usageLabel}`,
+      `Requirement: ${requirementLabel}`,
+      `Capacity / Size: ${capacityLabel}`,
+      `Preliminary Technologies: ${prelimTechs}`,
+      form.additionalRequirements.trim()
+        ? `Additional Notes: ${form.additionalRequirements.trim()}`
+        : '',
+    ].filter(Boolean);
+
+    return lines.join('\n');
+  };
+
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     const cleanedMobile = form.mobile.replace(/\D/g, '');
@@ -178,6 +217,11 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
 
     setError('');
     setSubmitting(true);
+
+    // Build and open WhatsApp synchronously inside the user submit gesture so browsers don't block it
+    const whatsAppUrl = buildWhatsAppLink(buildFullWhatsAppMessage());
+    window.open(whatsAppUrl, '_blank', 'noopener,noreferrer');
+    trackConversionEvent('whatsapp_click', { label: 'wizard_submit_redirect' });
 
     try {
       const result = await submitCrownForm('filter_questionnaire', {
@@ -199,17 +243,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
     }
   };
 
-  const summaryWhatsAppText = [
-    'Hello Crown Filters, I completed the Find Your Filter questionnaire.',
-    `Water source: ${WATER_SOURCES.find((s) => s.id === form.waterSource)?.label || 'Not specified'}`,
-    `Observations: ${form.waterProblems
-      .map((p) => WATER_PROBLEMS.find((x) => x.id === p)?.label)
-      .filter(Boolean)
-      .join(', ')}`,
-    `Usage: ${USAGE_PLACES.find((u) => u.id === form.usagePlace)?.label || 'Not specified'}`,
-    `Requirement: ${REQUIREMENTS.find((r) => r.id === form.requirement)?.label || 'Not specified'}`,
-    `Locality / PIN: ${form.location || 'Bengaluru'} ${form.pinCode || ''}`,
-  ].join(' | ');
+  const summaryWhatsAppText = buildFullWhatsAppMessage();
 
   return (
     <div className="rounded-xl border border-[#DCE7ED] bg-white shadow-[0_14px_40px_-16px_rgba(7,59,92,0.12)]">
@@ -325,7 +359,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
               </p>
             </div>
 
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap items-center gap-3">
               <a
                 href={buildWhatsAppLink(summaryWhatsAppText)}
                 target="_blank"
@@ -336,7 +370,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                 className="inline-flex items-center gap-2 rounded-lg bg-[#073B5C] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#1261A0]"
               >
                 <MessageCircle className="h-4 w-4 text-[#80DDE5]" />
-                Talk to Our Expert on WhatsApp
+                Send / Reopen Message on WhatsApp
               </a>
             </div>
           </div>

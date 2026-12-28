@@ -66,6 +66,8 @@ export function SeoHead({
       '@type': ['Organization', 'LocalBusiness'],
       name: BUSINESS_CONFIG.brandName,
       url: BUSINESS_CONFIG.siteUrl,
+      logo: `${BUSINESS_CONFIG.siteUrl}/images/crown-logo.webp`,
+      telephone: BUSINESS_CONFIG.contact.phoneDisplay,
       description:
         'Water purification consultant and solutions provider offering RO installation, servicing, relocation, commercial RO systems, water softeners, and multi-brand filtration guidance in Bengaluru.',
       areaServed: {
