@@ -246,9 +246,9 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
   const summaryWhatsAppText = buildFullWhatsAppMessage();
 
   return (
-    <div className="rounded-xl border border-[#DCE7ED] bg-white shadow-[0_14px_40px_-16px_rgba(7,59,92,0.12)]">
+    <div className="crown-surface rounded-xl border border-[#C6DAEA] shadow-[0_14px_40px_-16px_rgba(7,59,92,0.14)]">
       {/* Top progress header */}
-      <div className="border-b border-[#DCE7ED] bg-[#F3F8FA] px-5 py-5 sm:px-8">
+      <div className="border-b border-[#C6DAEA] bg-[#D5E5F2]/80 px-5 py-5 sm:px-8">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
@@ -302,7 +302,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
       <div className="p-5 sm:p-8">
         {receipt ? (
           <div className="space-y-6">
-            <div className="rounded-xl border border-[#80DDE5] bg-[#F3F8FA] p-6">
+            <div className="rounded-xl border border-[#80DDE5] bg-[#DCEAF5]/85 p-6">
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div>
                   <span className="inline-flex items-center gap-1.5 rounded-md bg-[#073B5C] px-2.5 py-1 text-xs font-semibold text-white">
@@ -319,7 +319,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCE7ED] bg-white px-3 py-2 text-xs font-semibold text-[#073B5C] hover:bg-[#F3F8FA]"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] px-3 py-2 text-xs font-semibold text-[#073B5C] hover:bg-[#E2EEF7]"
                 >
                   <RotateCcw className="h-3.5 w-3.5" />
                   Start Again
@@ -331,7 +331,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
               {guidance.suggestedTechnologies.map((tech) => (
                 <div
                   key={tech.name}
-                  className="rounded-lg border border-[#DCE7ED] bg-white p-4"
+                  className="rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] p-4"
                 >
                   <p className="text-xs font-semibold uppercase tracking-[0.1em] text-[#1261A0]">
                     Preliminary Category
@@ -398,8 +398,8 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         }}
                         className={`flex min-h-[52px] w-full flex-col items-start justify-center rounded-lg border p-3.5 text-left transition sm:p-4 ${
                           selected
-                            ? 'border-[#1261A0] bg-[#F3F8FA] ring-2 ring-[#36BFD0]/35'
-                            : 'border-[#DCE7ED] bg-white hover:border-[#80DDE5]'
+                            ? 'border-[#1261A0] bg-[#D9E9F6] ring-2 ring-[#36BFD0]/35'
+                            : 'border-[#C6DAEA] bg-[#EFF6FC] hover:border-[#80DDE5]'
                         }`}
                       >
                         <span className="font-[Manrope] text-sm font-bold leading-snug text-[#073B5C]">
@@ -432,8 +432,8 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         onClick={() => toggleProblem(opt.id)}
                         className={`flex min-h-[48px] w-full items-center justify-between gap-3 rounded-lg border px-4 py-3.5 text-left text-sm font-medium transition ${
                           checked
-                            ? 'border-[#1261A0] bg-[#F3F8FA] font-semibold text-[#073B5C]'
-                            : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
+                            ? 'border-[#1261A0] bg-[#D9E9F6] font-semibold text-[#073B5C]'
+                            : 'border-[#C6DAEA] bg-[#EFF6FC] text-[#172B3A] hover:border-[#80DDE5]'
                         }`}
                       >
                         <span className="leading-snug">{opt.label}</span>
@@ -475,8 +475,8 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         }}
                         className={`min-h-[48px] w-full rounded-lg border px-4 py-3.5 text-left text-sm font-semibold leading-snug transition ${
                           selected
-                            ? 'border-[#1261A0] bg-[#F3F8FA] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
-                            : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
+                            ? 'border-[#1261A0] bg-[#D9E9F6] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
+                            : 'border-[#C6DAEA] bg-[#EFF6FC] text-[#172B3A] hover:border-[#80DDE5]'
                         }`}
                       >
                         {opt.label}
@@ -509,8 +509,8 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         }}
                         className={`min-h-[48px] w-full rounded-lg border px-4 py-3.5 text-left text-sm font-semibold leading-snug transition ${
                           selected
-                            ? 'border-[#1261A0] bg-[#F3F8FA] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
-                            : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
+                            ? 'border-[#1261A0] bg-[#D9E9F6] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
+                            : 'border-[#C6DAEA] bg-[#EFF6FC] text-[#172B3A] hover:border-[#80DDE5]'
                         }`}
                       >
                         {opt.label}
@@ -566,8 +566,8 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                       }}
                       className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border px-4 py-3 text-left text-sm font-semibold leading-snug transition ${
                         form.commercialNeedsAssessment
-                          ? 'border-[#1261A0] bg-[#F3F8FA] text-[#073B5C]'
-                          : 'border-[#DCE7ED] bg-white text-[#172B3A]'
+                          ? 'border-[#1261A0] bg-[#D9E9F6] text-[#073B5C]'
+                          : 'border-[#C6DAEA] bg-[#EFF6FC] text-[#172B3A]'
                       }`}
                     >
                       <span
@@ -596,8 +596,8 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                           }}
                           className={`min-h-[48px] w-full rounded-lg border px-4 py-3.5 text-left text-sm font-semibold leading-snug transition ${
                             selected
-                              ? 'border-[#1261A0] bg-[#F3F8FA] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
-                              : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
+                              ? 'border-[#1261A0] bg-[#D9E9F6] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
+                              : 'border-[#C6DAEA] bg-[#EFF6FC] text-[#172B3A] hover:border-[#80DDE5]'
                           }`}
                         >
                           {opt.label}
@@ -612,7 +612,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
             {/* STEP 6 — PRELIMINARY TECHNOLOGIES PREVIEW + CUSTOMER CONTACT */}
             {step === 6 && (
               <div className="space-y-6">
-                <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-5">
+                <div className="rounded-xl border border-[#C6DAEA] bg-[#DCEAF5]/85 p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                     Preliminary Orientation
                   </p>
@@ -627,7 +627,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                     {guidance.suggestedTechnologies.map((tech) => (
                       <div
                         key={tech.name}
-                        className="rounded-lg border border-[#DCE7ED] bg-white p-3.5"
+                        className="rounded-lg border border-[#C6DAEA] bg-[#EFF6FC] p-3.5"
                       >
                         <p className="font-[Manrope] text-sm font-bold text-[#073B5C]">
                           {tech.name}
@@ -639,7 +639,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                     ))}
                   </div>
 
-                  <div className="mt-4 flex items-start gap-2.5 rounded-lg border border-[#DCE7ED] bg-white p-3.5 text-xs leading-relaxed text-[#64748B]">
+                  <div className="mt-4 flex items-start gap-2.5 rounded-lg border border-[#C6DAEA] bg-[#EFF6FC] p-3.5 text-xs leading-relaxed text-[#64748B]">
                     <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#1261A0]" />
                     <div>
                       <span className="font-semibold text-[#073B5C]">
@@ -667,7 +667,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                           setForm((prev) => ({ ...prev, contactName: e.target.value }))
                         }
                         placeholder="Full name"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div>
@@ -680,7 +680,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         value={form.mobile}
                         onChange={(e) => setForm((prev) => ({ ...prev, mobile: e.target.value }))}
                         placeholder="10-digit mobile number"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div>
@@ -692,7 +692,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         value={form.email}
                         onChange={(e) => setForm((prev) => ({ ...prev, email: e.target.value }))}
                         placeholder="name@example.com"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -709,7 +709,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                             setForm((prev) => ({ ...prev, pinCode: e.target.value }))
                           }
                           placeholder="560043"
-                          className="w-full rounded-lg border border-[#DCE7ED] px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                          className="crown-input w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                         />
                       </div>
                       <div>
@@ -724,7 +724,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                             setForm((prev) => ({ ...prev, location: e.target.value }))
                           }
                           placeholder="e.g. Banaswadi"
-                          className="w-full rounded-lg border border-[#DCE7ED] px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                          className="crown-input w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                         />
                       </div>
                     </div>
@@ -744,7 +744,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         }))
                       }
                       placeholder="Any brand preference, kitchen space notes, or existing TDS reading..."
-                      className="w-full rounded-lg border border-[#DCE7ED] px-3.5 py-2 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                      className="crown-input w-full rounded-lg border px-3.5 py-2 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                     />
                   </div>
 

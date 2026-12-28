@@ -44,7 +44,7 @@ export function TestimonialsSection() {
               href={profileUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 self-start rounded-lg border border-[#DCE7ED] bg-[#F3F8FA] px-4 py-2.5 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0] hover:bg-white md:self-auto"
+              className="inline-flex items-center gap-2 self-start rounded-lg border border-[#C6DAEA] bg-[#E8F1F8] px-4 py-2.5 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0] hover:bg-[#EEF5FB] md:self-auto"
             >
               Google Business Profile
               <ExternalLink className="h-4 w-4 text-[#1261A0]" />
@@ -52,7 +52,7 @@ export function TestimonialsSection() {
           ) : (
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 self-start rounded-lg border border-[#DCE7ED] bg-[#F3F8FA] px-4 py-2.5 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0] hover:bg-white md:self-auto"
+              className="inline-flex items-center gap-2 self-start rounded-lg border border-[#C6DAEA] bg-[#E8F1F8] px-4 py-2.5 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0] hover:bg-[#EEF5FB] md:self-auto"
             >
               Google Business Profile (Coming Upon Verification)
               <ExternalLink className="h-4 w-4 text-[#64748B]" />
@@ -78,9 +78,9 @@ export function TestimonialsSection() {
             ))}
           </div>
         ) : (
-          <div className="mt-10 rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-8 sm:p-10">
+          <div className="crown-surface mt-10 rounded-xl border border-[#C6DAEA] p-8 sm:p-10">
             <div className="mx-auto max-w-xl text-center">
-              <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-lg border border-[#DCE7ED] bg-white text-[#1261A0]">
+              <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] text-[#1261A0]">
                 <MessageSquareQuote className="h-5 w-5" />
               </div>
               <p className="mt-4 font-[Manrope] text-lg font-bold text-[#073B5C]">

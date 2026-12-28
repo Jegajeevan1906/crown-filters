@@ -143,7 +143,7 @@ export function NotFoundPage() {
         canonicalPath="/404"
       />
       <section className="flex min-h-[60vh] items-center justify-center bg-transparent px-4 py-20">
-        <div className="max-w-md rounded-xl border border-[#DCE7ED] bg-white p-8 text-center">
+        <div className="crown-surface max-w-md rounded-xl border border-[#C6DAEA] p-8 text-center">
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1261A0]">404</p>
           <h1 className="mt-2 font-[Manrope] text-2xl font-bold text-[#073B5C]">
             This Page Isn&apos;t in the Flow

@@ -32,7 +32,7 @@ export function ContactPage() {
           <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
             {/* Business details & direct channels */}
             <div className="space-y-6 lg:col-span-6">
-              <div className="rounded-xl border border-[#DCE7ED] bg-white p-5 sm:p-8 shadow-sm">
+              <div className="crown-surface rounded-xl border border-[#C6DAEA] p-5 shadow-sm sm:p-8">
                 <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
                   {BUSINESS_CONFIG.brandName}
                 </h2>
@@ -130,7 +130,7 @@ export function ContactPage() {
                   </a>
                   <Link
                     to="/find-your-filter"
-                    className="flex flex-1 items-center justify-center gap-2 rounded-lg border border-[#DCE7ED] bg-white px-5 py-3 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0]"
+                    className="flex flex-1 items-center justify-center gap-2 rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] px-5 py-3 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0]"
                   >
                     Find Your Filter
                     <ArrowRight className="h-4 w-4 text-[#1261A0]" />
@@ -139,7 +139,7 @@ export function ContactPage() {
               </div>
 
               {/* Transparent local SEO target area matrix */}
-              <div className="rounded-xl border border-[#DCE7ED] bg-white p-6">
+              <div className="crown-surface rounded-xl border border-[#C6DAEA] p-6">
                 <h3 className="font-[Manrope] text-base font-bold text-[#073B5C]">
                   Target Bengaluru Service Areas (Verification Pending)
                 </h3>
@@ -162,8 +162,8 @@ export function ContactPage() {
 
             {/* Google Maps location */}
             <div className="space-y-6 lg:col-span-6">
-              <div className="overflow-hidden rounded-xl border border-[#DCE7ED] bg-white shadow-sm">
-                <div className="border-b border-[#DCE7ED] bg-[#F3F8FA] px-5 py-4">
+              <div className="crown-surface overflow-hidden rounded-xl border border-[#C6DAEA] shadow-sm">
+                <div className="border-b border-[#C6DAEA] bg-[#D5E5F2]/80 px-5 py-4">
                   <p className="text-xs font-bold text-[#073B5C]">
                     Crown Filters &mdash; East Bengaluru Location
                   </p>
@@ -180,7 +180,7 @@ export function ContactPage() {
                 />
               </div>
 
-              <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-6">
+              <div className="crown-surface rounded-xl border border-[#C6DAEA] p-6">
                 <h3 className="font-[Manrope] text-base font-bold text-[#073B5C]">
                   Looking for Commercial Water Treatment?
                 </h3>

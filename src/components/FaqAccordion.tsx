@@ -27,7 +27,7 @@ export function FaqAccordion({ items, showCategories = false }: FaqAccordionProp
               className={`rounded-md border px-3.5 py-1.5 text-xs font-semibold transition ${
                 category === cat
                   ? 'border-[#073B5C] bg-[#073B5C] text-white'
-                  : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
+                  : 'border-[#C6DAEA] bg-[#E8F1F8] text-[#172B3A] hover:border-[#80DDE5]'
               }`}
             >
               {cat}
@@ -36,7 +36,7 @@ export function FaqAccordion({ items, showCategories = false }: FaqAccordionProp
         </div>
       )}
 
-      <div className="divide-y divide-[#DCE7ED] rounded-xl border border-[#DCE7ED] bg-white">
+      <div className="crown-surface divide-y divide-[#C6DAEA] rounded-xl border border-[#C6DAEA]">
         {visibleItems.map((item) => {
           const isOpen = openId === item.id;
           return (
@@ -46,7 +46,7 @@ export function FaqAccordion({ items, showCategories = false }: FaqAccordionProp
                 aria-expanded={isOpen}
                 aria-controls={`faq-panel-${item.id}`}
                 onClick={() => setOpenId(isOpen ? null : item.id)}
-                className="flex w-full items-center justify-between gap-4 px-5 py-4.5 text-left transition hover:bg-[#F3F8FA]/60 sm:px-6"
+                className="flex w-full items-center justify-between gap-4 px-5 py-4.5 text-left transition hover:bg-[#DCE8F2]/60 sm:px-6"
               >
                 <span className="font-[Manrope] text-[15px] font-bold text-[#073B5C] sm:text-base">
                   {item.question}
@@ -60,7 +60,7 @@ export function FaqAccordion({ items, showCategories = false }: FaqAccordionProp
               {isOpen && (
                 <div
                   id={`faq-panel-${item.id}`}
-                  className="border-t border-[#DCE7ED]/60 bg-[#F3F8FA]/40 px-5 py-4 text-sm leading-relaxed text-[#172B3A] sm:px-6"
+                  className="border-t border-[#C6DAEA]/70 bg-[#DFEBF5]/60 px-5 py-4 text-sm leading-relaxed text-[#172B3A] sm:px-6"
                 >
                   {item.answer}
                 </div>

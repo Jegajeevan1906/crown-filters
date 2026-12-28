@@ -104,7 +104,7 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
                   alt="Water testing glassware, TDS meter, and precision brass valves"
                   className="aspect-[4/3] w-full object-cover"
                 />
-                <div className="border-t border-[#DCE7ED] bg-white p-6">
+                <div className="border-t border-[#C6DAEA] bg-[#EAF2F9] p-6">
                   <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                     <Droplets className="h-4 w-4 text-[#36BFD0]" />
                     Core Principle
@@ -131,7 +131,7 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
                 </div>
               </div>
 
-              <div className="rounded-xl border border-[#DCE7ED] bg-white p-6 shadow-sm">
+              <div className="crown-surface rounded-xl border border-[#C6DAEA] p-6 shadow-sm">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                   <MapPin className="h-4 w-4" />
                   Bengaluru Service Base
@@ -144,7 +144,7 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
                     <span
                       key={area.name}
                       title={area.status}
-                      className="rounded border border-[#DCE7ED] bg-[#F3F8FA] px-2 py-1 text-[11px] font-medium text-[#64748B]"
+                      className="rounded border border-[#C6DAEA] bg-[#EFF6FC] px-2 py-1 text-[11px] font-medium text-[#64748B]"
                     >
                       {area.name}
                     </span>

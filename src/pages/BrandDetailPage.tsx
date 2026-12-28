@@ -48,11 +48,11 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
             {/* Left visual showcase */}
             <div className="lg:col-span-5">
-              <div className="overflow-hidden rounded-xl border border-[#DCE7ED] bg-white">
-                <div className="flex items-center justify-between border-b border-[#DCE7ED] bg-[#F3F8FA] px-5 py-4">
+              <div className="crown-surface overflow-hidden rounded-xl border border-[#C6DAEA]">
+                <div className="flex items-center justify-between border-b border-[#C6DAEA] bg-[#D8E7F4]/80 px-5 py-4">
                   <div
                     className={`inline-flex h-10 items-center rounded-md px-3 ${
-                      brand.logoDarkBg ? 'bg-[#073B5C]' : 'bg-white border border-[#DCE7ED]'
+                      brand.logoDarkBg ? 'bg-[#073B5C]' : 'border border-[#C6DAEA] bg-[#F1F7FC]'
                     }`}
                   >
                     <img
@@ -71,7 +71,7 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
                     <ExternalLink className="h-3.5 w-3.5" />
                   </a>
                 </div>
-                <div className="flex aspect-square items-center justify-center p-8">
+                <div className="flex aspect-square items-center justify-center bg-[#EEF5FB] p-8">
                   <img
                     src={brand.productImage}
                     alt={brand.productImageAlt}

@@ -214,14 +214,14 @@ export function CommercialSolutionsPage() {
                 onClick={() =>
                   trackConversionEvent('whatsapp_click', { label: 'commercial_page_whatsapp' })
                 }
-                className="inline-flex items-center gap-2 rounded-lg border border-[#DCE7ED] bg-white px-4 py-2.5 text-xs font-semibold text-[#073B5C] hover:border-[#36BFD0]"
+                className="inline-flex items-center gap-2 rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] px-4 py-2.5 text-xs font-semibold text-[#073B5C] hover:border-[#36BFD0]"
               >
                 <MessageCircle className="h-4 w-4 text-[#1261A0]" />
                 Connect on WhatsApp
               </a>
             </div>
 
-            <div className="rounded-xl border border-[#DCE7ED] bg-white p-6 sm:p-8 lg:col-span-7">
+            <div className="crown-surface rounded-xl border border-[#C6DAEA] p-6 sm:p-8 lg:col-span-7">
               {receipt ? (
                 <div className="py-6">
                   <CheckCircle2 className="h-10 w-10 text-[#1261A0]" />
@@ -259,7 +259,7 @@ export function CommercialSolutionsPage() {
                         value={companyName}
                         onChange={(e) => setCompanyName(e.target.value)}
                         placeholder="Organization / Facility name"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div>
@@ -272,7 +272,7 @@ export function CommercialSolutionsPage() {
                         value={contactPerson}
                         onChange={(e) => setContactPerson(e.target.value)}
                         placeholder="Full name"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div>
@@ -285,7 +285,7 @@ export function CommercialSolutionsPage() {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="10-digit contact number"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div>
@@ -297,7 +297,7 @@ export function CommercialSolutionsPage() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="work@company.com"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div>
@@ -307,7 +307,7 @@ export function CommercialSolutionsPage() {
                       <select
                         value={industry}
                         onChange={(e) => setIndustry(e.target.value)}
-                        className="w-full rounded-lg border border-[#DCE7ED] bg-white px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       >
                         {SECTORS.map((s) => (
                           <option key={s} value={s}>
@@ -326,7 +326,7 @@ export function CommercialSolutionsPage() {
                         value={requiredCapacity}
                         onChange={(e) => setRequiredCapacity(e.target.value)}
                         placeholder="e.g. 250 LPH or Need Assessment"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div>
@@ -338,7 +338,7 @@ export function CommercialSolutionsPage() {
                         value={dailyConsumption}
                         onChange={(e) => setDailyConsumption(e.target.value)}
                         placeholder="Approx. litres per day"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                     <div>
@@ -350,7 +350,7 @@ export function CommercialSolutionsPage() {
                         value={location}
                         onChange={(e) => setLocation(e.target.value)}
                         placeholder="Area / Industrial zone in Bengaluru"
-                        className="w-full rounded-lg border border-[#DCE7ED] px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                        className="crown-input w-full rounded-lg border px-3 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
                   </div>
@@ -364,7 +364,7 @@ export function CommercialSolutionsPage() {
                       value={requirements}
                       onChange={(e) => setRequirements(e.target.value)}
                       placeholder="Raw water source (borewell/tanker), existing plant issues, or installation timeline..."
-                      className="w-full rounded-lg border border-[#DCE7ED] px-3 py-2 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
+                      className="crown-input w-full rounded-lg border px-3 py-2 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                     />
                   </div>
 

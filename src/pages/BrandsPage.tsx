@@ -51,7 +51,7 @@ export function BrandsPage({ onEnquireBrand }: BrandsPageProps) {
           </div>
 
           {/* CTA band */}
-          <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-7 sm:flex-row sm:items-center sm:p-9">
+          <div className="crown-surface mt-14 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#C6DAEA] p-7 sm:flex-row sm:items-center sm:p-9">
             <div>
               <h3 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
                 Not Sure Which Brand to Choose?
@@ -70,7 +70,7 @@ export function BrandsPage({ onEnquireBrand }: BrandsPageProps) {
           </div>
 
           {/* Transparent trademark & multi-brand disclosure */}
-          <div className="mt-8 flex items-start gap-3 rounded-lg border border-[#DCE7ED] bg-white p-4 text-xs leading-relaxed text-[#64748B]">
+          <div className="crown-surface mt-8 flex items-start gap-3 rounded-lg border border-[#C6DAEA] p-4 text-xs leading-relaxed text-[#64748B]">
             <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#1261A0]" />
             <p>
               <strong>Brand &amp; Trademark Notice:</strong> Crown Filters provides independent

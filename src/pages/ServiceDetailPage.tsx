@@ -180,7 +180,7 @@ export function ServiceDetailPage({ slug, onEnquireService }: ServiceDetailPageP
                         service: service.name,
                       })
                     }
-                    className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#DCE7ED] bg-white px-5 py-3 text-sm font-semibold text-[#073B5C] hover:border-[#36BFD0]"
+                    className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] px-5 py-3 text-sm font-semibold text-[#073B5C] hover:border-[#36BFD0]"
                   >
                     <MessageCircle className="h-4 w-4 text-[#1261A0]" />
                     Discuss on WhatsApp
@@ -188,7 +188,7 @@ export function ServiceDetailPage({ slug, onEnquireService }: ServiceDetailPageP
                 </div>
               </div>
 
-              <div className="rounded-xl border border-[#DCE7ED] bg-white p-6">
+              <div className="crown-surface rounded-xl border border-[#C6DAEA] p-6">
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#64748B]">
                   Other Crown Filters Services
                 </p>

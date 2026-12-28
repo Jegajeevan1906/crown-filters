@@ -12,10 +12,11 @@
   --color-royal: #1261A0;
   --color-aqua: #36BFD0;
   --color-cyan-water: #80DDE5;
-  --color-ice: #F3F8FA;
+  --color-ice: #E9F2F9;
+  --color-sky-grey: #D5E4F1;
   --color-slate: #64748B;
   --color-charcoal: #172B3A;
-  --color-silver: #DCE7ED;
+  --color-silver: #BDD5E8;
 
   --font-heading: "Manrope", system-ui, -apple-system, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
@@ -26,17 +27,19 @@
     scroll-behavior: smooth;
     font-family: var(--font-body);
     color: #172B3A;
-    background-color: #EEF2F6;
+    background-color: #D5E4F1;
     overflow-x: clip;
   }
 
   body {
-    background-color: #EEF2F6;
+    /* Richer grey + sky-blue mixture with clearly visible cute glossy bubbles */
+    background-color: #D5E4F1;
     background-image:
-      radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.72) 0%, transparent 45%),
-      radial-gradient(circle at 82% 28%, rgba(54, 191, 208, 0.07) 0%, transparent 40%),
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none'%3E%3Ccircle cx='28' cy='32' r='7.5' fill='rgba(255,255,255,0.48)' stroke='rgba(7,59,92,0.08)' stroke-width='1'/%3E%3Ccircle cx='25.5' cy='29.5' r='2' fill='rgba(255,255,255,0.92)'/%3E%3Ccircle cx='112' cy='24' r='4.2' fill='rgba(54,191,208,0.08)' stroke='rgba(7,59,92,0.07)' stroke-width='0.9'/%3E%3Ccircle cx='110.5' cy='22.5' r='1.1' fill='rgba(255,255,255,0.9)'/%3E%3Ccircle cx='152' cy='68' r='9.5' fill='rgba(255,255,255,0.45)' stroke='rgba(18,97,160,0.08)' stroke-width='1'/%3E%3Ccircle cx='148.5' cy='64.5' r='2.5' fill='rgba(255,255,255,0.95)'/%3E%3Ccircle cx='68' cy='86' r='5.5' fill='rgba(255,255,255,0.42)' stroke='rgba(7,59,92,0.07)' stroke-width='0.9'/%3E%3Ccircle cx='66' cy='84' r='1.4' fill='rgba(255,255,255,0.9)'/%3E%3Ccircle cx='18' cy='128' r='4.5' fill='rgba(54,191,208,0.07)' stroke='rgba(7,59,92,0.07)' stroke-width='0.8'/%3E%3Ccircle cx='16.5' cy='126.5' r='1.2' fill='rgba(255,255,255,0.88)'/%3E%3Ccircle cx='128' cy='132' r='6.8' fill='rgba(255,255,255,0.46)' stroke='rgba(7,59,92,0.08)' stroke-width='0.9'/%3E%3Ccircle cx='125.6' cy='129.6' r='1.8' fill='rgba(255,255,255,0.92)'/%3E%3Ccircle cx='82' cy='154' r='3.5' fill='rgba(255,255,255,0.5)' stroke='rgba(18,97,160,0.07)' stroke-width='0.8'/%3E%3Ccircle cx='81' cy='153' r='0.9' fill='rgba(255,255,255,0.95)'/%3E%3C/g%3E%3C/svg%3E");
-    background-size: auto, auto, 180px 180px;
+      radial-gradient(circle at 14% 12%, rgba(255, 255, 255, 0.55) 0%, transparent 40%),
+      radial-gradient(circle at 86% 24%, rgba(54, 191, 208, 0.22) 0%, transparent 45%),
+      radial-gradient(circle at 48% 78%, rgba(164, 206, 238, 0.35) 0%, transparent 52%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none'%3E%3Ccircle cx='34' cy='40' r='14' fill='rgba(176,222,250,0.58)' stroke='rgba(18,97,160,0.34)' stroke-width='1.35'/%3E%3Cpath d='M26 35a7 7 0 0 1 7-6' stroke='rgba(255,255,255,0.96)' stroke-width='2.1' stroke-linecap='round'/%3E%3Ccircle cx='54' cy='22' r='6' fill='rgba(255,255,255,0.65)' stroke='rgba(18,97,160,0.3)' stroke-width='1.1'/%3E%3Ccircle cx='52' cy='20' r='1.7' fill='rgba(255,255,255,0.98)'/%3E%3Ccircle cx='18' cy='60' r='4.2' fill='rgba(128,221,229,0.52)' stroke='rgba(18,97,160,0.28)' stroke-width='1'/%3E%3Ccircle cx='144' cy='48' r='11' fill='rgba(255,255,255,0.58)' stroke='rgba(18,97,160,0.32)' stroke-width='1.25'/%3E%3Cpath d='M138 44a5.5 5.5 0 0 1 5.5-4.5' stroke='rgba(255,255,255,0.96)' stroke-width='1.8' stroke-linecap='round'/%3E%3Ccircle cx='162' cy='32' r='4.5' fill='rgba(176,222,250,0.62)' stroke='rgba(7,59,92,0.28)' stroke-width='1'/%3E%3Ccircle cx='188' cy='102' r='16.5' fill='rgba(176,222,250,0.54)' stroke='rgba(18,97,160,0.34)' stroke-width='1.4'/%3E%3Cpath d='M179 95a8 8 0 0 1 8-6.5' stroke='rgba(255,255,255,0.96)' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='168' cy='123' r='6.5' fill='rgba(255,255,255,0.64)' stroke='rgba(18,97,160,0.3)' stroke-width='1.1'/%3E%3Ccircle cx='166' cy='121' r='1.8' fill='rgba(255,255,255,0.98)'/%3E%3Ccircle cx='98' cy='116' r='8.5' fill='rgba(128,221,229,0.48)' stroke='rgba(18,97,160,0.32)' stroke-width='1.15'/%3E%3Cpath d='M93.5 112.5a4 4 0 0 1 4-3.3' stroke='rgba(255,255,255,0.96)' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='162' r='12.5' fill='rgba(255,255,255,0.58)' stroke='rgba(18,97,160,0.32)' stroke-width='1.25'/%3E%3Cpath d='M43.5 157a6 6 0 0 1 6-5' stroke='rgba(255,255,255,0.96)' stroke-width='1.9' stroke-linecap='round'/%3E%3Ccircle cx='68' cy='145' r='5.2' fill='rgba(176,222,250,0.64)' stroke='rgba(18,97,160,0.28)' stroke-width='1.05'/%3E%3Ccircle cx='138' cy='180' r='9.2' fill='rgba(176,222,250,0.56)' stroke='rgba(18,97,160,0.32)' stroke-width='1.15'/%3E%3Cpath d='M133.5 176.2a4.3 4.3 0 0 1 4.3-3.5' stroke='rgba(255,255,255,0.96)' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='154' cy='195' r='4.2' fill='rgba(255,255,255,0.68)' stroke='rgba(18,97,160,0.28)' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: auto, auto, auto, 220px 220px;
     overflow-x: clip;
   }
 
@@ -78,18 +81,38 @@
   animation: ripplePulse 2.8s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
 }
 
-/* Editorial card border and elevation system */
+/* Translucent frosted sky-grey surfaces so bubbles remain visible across cards and panels */
+.crown-surface {
+  background-color: rgba(232, 242, 250, 0.68);
+  background-image: linear-gradient(
+    145deg,
+    rgba(241, 248, 253, 0.72) 0%,
+    rgba(218, 234, 246, 0.68) 100%
+  );
+  backdrop-filter: blur(5px);
+}
+
 .crown-card {
-  background-color: #FFFFFF;
-  border: 1px solid #DCE7ED;
+  background-color: rgba(233, 242, 250, 0.72);
+  background-image:
+    radial-gradient(circle at 88% 14%, rgba(54, 191, 208, 0.16) 0%, transparent 45%),
+    linear-gradient(160deg, rgba(242, 248, 253, 0.76) 0%, rgba(219, 234, 246, 0.68) 100%);
+  backdrop-filter: blur(4px);
+  border: 1px solid #BDD5E8;
   border-radius: 0.625rem;
-  box-shadow: 0 2px 6px rgba(7, 59, 92, 0.05);
+  box-shadow: 0 4px 14px -4px rgba(7, 59, 92, 0.09);
   transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .crown-card:hover {
-  border-color: #80DDE5;
-  box-shadow: 0 10px 26px -8px rgba(7, 59, 92, 0.1);
+  border-color: #36BFD0;
+  box-shadow: 0 10px 26px -8px rgba(7, 59, 92, 0.15);
+}
+
+.crown-input {
+  background-color: rgba(241, 247, 252, 0.88);
+  border-color: #B9D2E5;
+  color: #172B3A;
 }
 
 /* Scroll reveal helper */

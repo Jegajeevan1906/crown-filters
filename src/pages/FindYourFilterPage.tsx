@@ -30,7 +30,7 @@ export function FindYourFilterPage() {
           <FilterFinderWizard />
 
           <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
-            <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-5">
+            <div className="crown-surface rounded-xl border border-[#C6DAEA] p-5">
               <Droplets className="h-5 w-5 text-[#1261A0]" />
               <h2 className="mt-3 font-[Manrope] text-sm font-bold text-[#073B5C]">
                 No Automatic RO Bias
@@ -40,7 +40,7 @@ export function FindYourFilterPage() {
                 UV, UF, and carbon approaches whenever they align better.
               </p>
             </div>
-            <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-5">
+            <div className="crown-surface rounded-xl border border-[#C6DAEA] p-5">
               <ShieldCheck className="h-5 w-5 text-[#1261A0]" />
               <h2 className="mt-3 font-[Manrope] text-sm font-bold text-[#073B5C]">
                 Honest Technical Limits
@@ -50,7 +50,7 @@ export function FindYourFilterPage() {
                 incorporates water testing (TDS, hardness, and source stability).
               </p>
             </div>
-            <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-5">
+            <div className="crown-surface rounded-xl border border-[#C6DAEA] p-5">
               <CheckCircle2 className="h-5 w-5 text-[#1261A0]" />
               <h2 className="mt-3 font-[Manrope] text-sm font-bold text-[#073B5C]">
                 Domestic &amp; Commercial Paths

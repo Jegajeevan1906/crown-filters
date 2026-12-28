@@ -77,7 +77,7 @@ export function ServicesPage({ onEnquireService }: ServicesPageProps) {
               </Link>
               <Link
                 to="/components"
-                className="rounded-lg border border-[#DCE7ED] bg-white px-5 py-3 text-sm font-semibold text-[#073B5C] hover:border-[#36BFD0]"
+                className="rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] px-5 py-3 text-sm font-semibold text-[#073B5C] hover:border-[#36BFD0]"
               >
                 View Filtration Components
               </Link>

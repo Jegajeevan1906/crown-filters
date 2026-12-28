@@ -11,7 +11,7 @@ interface PageHeaderProps {
 
 export function PageHeader({ eyebrow, title, subtitle, breadcrumbs }: PageHeaderProps) {
   return (
-    <section className="border-b border-[#DCE7ED] bg-[#E6EDF3]/80 py-10 sm:py-16">
+    <section className="border-b border-[#BDD5E8] bg-[#C8DDF0]/45 py-10 backdrop-blur-[1px] sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-1.5 text-xs">
           {breadcrumbs.map((crumb, idx) => {

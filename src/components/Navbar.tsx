@@ -56,8 +56,8 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
     <header
       className={`sticky top-0 z-40 w-full transition-all duration-200 ${
         scrolled
-          ? 'border-b border-[#DCE7ED] bg-white/95 shadow-[0_6px_20px_-10px_rgba(7,59,92,0.12)] backdrop-blur-md'
-          : 'border-b border-[#DCE7ED]/80 bg-white'
+          ? 'border-b border-[#BDD5E8] bg-[#DFECF7]/90 shadow-[0_6px_20px_-10px_rgba(7,59,92,0.14)] backdrop-blur-md'
+          : 'border-b border-[#BDD5E8]/85 bg-[#DFECF7]/82 backdrop-blur-sm'
       }`}
     >
       <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
@@ -92,7 +92,7 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
                 </div>
                 {servicesOpen && (
                   <div className="absolute left-0 top-full w-72 pt-1.5">
-                    <div className="rounded-lg border border-[#DCE7ED] bg-white p-2 shadow-xl">
+                    <div className="rounded-lg border border-[#C6DAEA] bg-[#EAF2F9] p-2 shadow-xl">
                       {SERVICES.map((svc) => (
                         <Link
                           key={svc.id}
@@ -169,7 +169,7 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
 
       {/* Responsive mobile drawer */}
       {mobileOpen && (
-        <div className="fixed inset-x-0 top-[74px] bottom-0 z-50 overflow-y-auto border-t border-[#DCE7ED] bg-white px-4 pb-10 pt-4 xl:hidden">
+        <div className="fixed inset-x-0 top-[74px] bottom-0 z-50 overflow-y-auto border-t border-[#C6DAEA] bg-[#E5EFF7] px-4 pb-10 pt-4 xl:hidden">
           <nav aria-label="Mobile navigation" className="flex flex-col space-y-1">
             {NAV_LINKS.map((item) => (
               <NavLink
@@ -229,7 +229,7 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
               <a
                 href="tel:+918919729694"
                 onClick={() => trackConversionEvent('phone_call_click', { label: 'mobile_drawer' })}
-                className="flex w-full items-center justify-center rounded-lg border border-[#DCE7ED] bg-white px-4 py-2.5 text-sm font-semibold text-[#172B3A]"
+                className="flex w-full items-center justify-center rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] px-4 py-2.5 text-sm font-semibold text-[#172B3A]"
               >
                 Call +91 89197 29694
               </a>

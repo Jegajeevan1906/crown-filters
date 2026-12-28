@@ -192,7 +192,7 @@ export function WaterJournalPage() {
                 className={`rounded-lg border px-4 py-2 text-xs font-semibold transition ${
                   activeCategory === cat
                     ? 'border-[#073B5C] bg-[#073B5C] text-white'
-                    : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
+                    : 'border-[#C6DAEA] bg-[#E8F1F8] text-[#172B3A] hover:border-[#80DDE5]'
                 }`}
               >
                 {cat}

@@ -51,7 +51,7 @@ export function ComponentsPage({ onOpenConsultation }: ComponentsPageProps) {
       <section className="bg-transparent py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Important advisory banner */}
-          <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-5 text-sm leading-relaxed text-[#172B3A]">
+          <div className="crown-surface mb-8 flex items-start gap-3 rounded-xl border border-[#C6DAEA] p-5 text-sm leading-relaxed text-[#172B3A]">
             <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#1261A0]" />
             <div>
               <span className="font-bold text-[#073B5C]">System Design Principle: </span>
@@ -73,7 +73,7 @@ export function ComponentsPage({ onOpenConsultation }: ComponentsPageProps) {
                 className={`rounded-lg border px-4 py-2 text-xs font-semibold transition ${
                   selectedCategory === cat
                     ? 'border-[#073B5C] bg-[#073B5C] text-white'
-                    : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
+                    : 'border-[#C6DAEA] bg-[#E8F1F8] text-[#172B3A] hover:border-[#80DDE5]'
                 }`}
               >
                 {cat}
@@ -93,7 +93,7 @@ export function ComponentsPage({ onOpenConsultation }: ComponentsPageProps) {
                     {comp.order}
                   </span>
                 </div>
-                <div className="flex aspect-[4/3] items-center justify-center border-b border-[#DCE7ED] bg-[#F3F8FA]/60 p-6">
+                <div className="flex aspect-[4/3] items-center justify-center border-b border-[#C6DAEA] bg-[#E8F1F8]/75 p-6">
                   <img
                     src={comp.image}
                     alt={comp.imageAlt}
