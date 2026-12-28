@@ -127,7 +127,7 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
             </div>
             <h3
               id="enquiry-modal-title"
-              className="font-[Manrope] text-xl font-bold text-[#073B5C]"
+              className="font-serif text-xl font-bold text-[#073B5C]"
             >
               Consultation Request Received
             </h3>
@@ -173,7 +173,7 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
             </p>
             <h3
               id="enquiry-modal-title"
-              className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C]"
+              className="mt-1 font-serif text-xl font-bold text-[#073B5C]"
             >
               {context.subject}
             </h3>

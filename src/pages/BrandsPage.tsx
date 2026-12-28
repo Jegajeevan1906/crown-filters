@@ -34,7 +34,7 @@ export function BrandsPage({ onEnquireBrand }: BrandsPageProps) {
       <section className="bg-transparent py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 max-w-3xl">
-            <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C] sm:text-3xl">
+            <h2 className="font-serif text-2xl font-bold text-[#073B5C] sm:text-3xl">
               Your Favourite Brands. Our Focus on the Right Fit.
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#64748B]">
@@ -53,7 +53,7 @@ export function BrandsPage({ onEnquireBrand }: BrandsPageProps) {
           {/* CTA band */}
           <div className="crown-surface mt-14 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#C6DAEA] p-7 sm:flex-row sm:items-center sm:p-9">
             <div>
-              <h3 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
+              <h3 className="font-serif text-2xl font-bold text-[#073B5C]">
                 Not Sure Which Brand to Choose?
               </h3>
               <p className="mt-1.5 text-sm text-[#64748B]">

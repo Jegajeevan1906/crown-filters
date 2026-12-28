@@ -33,7 +33,7 @@ export function TestimonialsSection() {
             </p>
             <h2
               id="testimonials-heading"
-              className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C] sm:text-4xl"
+              className="mt-2 font-serif text-3xl font-bold text-[#073B5C] sm:text-4xl"
             >
               Good Water. Better Experiences.
             </h2>
@@ -83,7 +83,7 @@ export function TestimonialsSection() {
               <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-lg border border-[#C6DAEA] bg-[#EEF5FB] text-[#1261A0]">
                 <MessageSquareQuote className="h-5 w-5" />
               </div>
-              <p className="mt-4 font-[Manrope] text-lg font-bold text-[#073B5C]">
+              <p className="mt-4 font-serif text-lg font-bold text-[#073B5C]">
                 Customer experiences will appear here.
               </p>
               <p className="mt-2 text-sm leading-relaxed text-[#64748B]">

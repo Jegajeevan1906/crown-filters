@@ -36,7 +36,7 @@ export function BrandCard({ brand, onEnquire }: BrandCardProps) {
       </div>
 
       <div className="flex flex-1 flex-col border-t border-[#C6DAEA] p-5">
-        <h3 className="font-[Manrope] text-lg font-bold text-[#073B5C]">{brand.displayName}</h3>
+        <h3 className="font-serif text-lg font-bold text-[#073B5C]">{brand.displayName}</h3>
         <p className="mt-2 text-sm leading-relaxed text-[#64748B]">{brand.shortIntro}</p>
 
         <div className="mt-4">

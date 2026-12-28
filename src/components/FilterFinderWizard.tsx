@@ -256,11 +256,11 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
               Interactive Water Assessment
             </span>
             {compactHeading ? (
-              <h3 className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C] sm:text-2xl">
+              <h3 className="mt-1 font-serif text-xl font-bold text-[#073B5C] sm:text-2xl">
                 Before we recommend a filter, we would like to understand your water.
               </h3>
             ) : (
-              <h2 className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C] sm:text-2xl">
+              <h2 className="mt-1 font-serif text-xl font-bold text-[#073B5C] sm:text-2xl">
                 Before we recommend a filter, we would like to understand your water.
               </h2>
             )}
@@ -309,7 +309,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                     <CheckCircle2 className="h-3.5 w-3.5 text-[#80DDE5]" />
                     Submission Recorded &bull; {receipt.referenceId}
                   </span>
-                  <h3 className="mt-3 font-[Manrope] text-2xl font-bold text-[#073B5C]">
+                  <h3 className="mt-3 font-serif text-2xl font-bold text-[#073B5C]">
                     {guidance.headline}
                   </h3>
                   <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#172B3A]">
@@ -336,7 +336,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                   <p className="text-xs font-semibold uppercase tracking-[0.1em] text-[#1261A0]">
                     Preliminary Category
                   </p>
-                  <h4 className="mt-1 font-[Manrope] text-base font-bold text-[#073B5C]">
+                  <h4 className="mt-1 font-serif text-base font-bold text-[#073B5C]">
                     {tech.name}
                   </h4>
                   <p className="mt-1.5 text-sm leading-relaxed text-[#64748B]">
@@ -382,7 +382,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                   Step 1 &mdash; Water Source
                 </p>
-                <h3 className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C]">
+                <h3 className="mt-1 font-serif text-xl font-bold text-[#073B5C]">
                   Where does your water come from?
                 </h3>
                 <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -402,7 +402,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                             : 'border-[#C6DAEA] bg-[#EFF6FC] hover:border-[#80DDE5]'
                         }`}
                       >
-                        <span className="font-[Manrope] text-sm font-bold leading-snug text-[#073B5C]">
+                        <span className="font-serif text-sm font-bold leading-snug text-[#073B5C]">
                           {opt.label}
                         </span>
                         <span className="mt-1 text-xs leading-relaxed text-[#64748B]">{opt.hint}</span>
@@ -419,7 +419,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                   Step 2 &mdash; Water Problem (Select all that apply)
                 </p>
-                <h3 className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C]">
+                <h3 className="mt-1 font-serif text-xl font-bold text-[#073B5C]">
                   What have you noticed about your water?
                 </h3>
                 <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -459,7 +459,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                   Step 3 &mdash; Usage
                 </p>
-                <h3 className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C]">
+                <h3 className="mt-1 font-serif text-xl font-bold text-[#073B5C]">
                   Where do you need water purification?
                 </h3>
                 <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -493,7 +493,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                   Step 4 &mdash; Requirement
                 </p>
-                <h3 className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C]">
+                <h3 className="mt-1 font-serif text-xl font-bold text-[#073B5C]">
                   What are you looking for?
                 </h3>
                 <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -527,7 +527,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                   Step 5 &mdash; {commercial ? 'Commercial Capacity' : 'Household Size'}
                 </p>
-                <h3 className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C]">
+                <h3 className="mt-1 font-serif text-xl font-bold text-[#073B5C]">
                   {commercial
                     ? 'What is your approximate daily water consumption?'
                     : 'How many people use drinking water daily?'}
@@ -616,7 +616,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                   <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                     Preliminary Orientation
                   </p>
-                  <h3 className="mt-1 font-[Manrope] text-2xl font-bold text-[#073B5C]">
+                  <h3 className="mt-1 font-serif text-2xl font-bold text-[#073B5C]">
                     {guidance.headline}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#172B3A]">
@@ -629,7 +629,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         key={tech.name}
                         className="rounded-lg border border-[#C6DAEA] bg-[#EFF6FC] p-3.5"
                       >
-                        <p className="font-[Manrope] text-sm font-bold text-[#073B5C]">
+                        <p className="font-serif text-sm font-bold text-[#073B5C]">
                           {tech.name}
                         </p>
                         <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
@@ -651,7 +651,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                 </div>
 
                 <form onSubmit={handleSubmit} className="space-y-4">
-                  <h4 className="font-[Manrope] text-base font-bold text-[#073B5C]">
+                  <h4 className="font-serif text-base font-bold text-[#073B5C]">
                     Step 6 &mdash; Share Your Details to Receive Tailored Guidance
                   </h4>
                   <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

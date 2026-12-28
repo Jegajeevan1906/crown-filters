@@ -65,7 +65,7 @@ export function FutureTeaserSection() {
             </span>
             <h2
               id="future-brand-heading"
-              className="mt-5 font-[Manrope] text-3xl font-bold leading-tight text-white sm:text-4xl"
+              className="mt-5 font-serif text-3xl font-bold leading-tight text-white sm:text-4xl"
             >
               Something New Is Taking Shape.
             </h2>

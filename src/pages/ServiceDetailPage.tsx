@@ -67,7 +67,7 @@ export function ServiceDetailPage({ slug, onEnquireService }: ServiceDetailPageP
               </div>
 
               <div>
-                <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
+                <h2 className="font-serif text-2xl font-bold text-[#073B5C]">
                   How Crown Filters Approaches {service.name}
                 </h2>
                 <p className="mt-3 text-base leading-relaxed text-[#172B3A]">
@@ -76,13 +76,13 @@ export function ServiceDetailPage({ slug, onEnquireService }: ServiceDetailPageP
               </div>
 
               <div>
-                <h3 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+                <h3 className="font-serif text-xl font-bold text-[#073B5C]">
                   What We Inspect &amp; Coordinate
                 </h3>
                 <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
                   {service.whatWeCheck.map((item) => (
                     <div key={item.title} className="crown-card p-5">
-                      <h4 className="font-[Manrope] text-sm font-bold text-[#073B5C]">
+                      <h4 className="font-serif text-sm font-bold text-[#073B5C]">
                         {item.title}
                       </h4>
                       <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">
@@ -95,7 +95,7 @@ export function ServiceDetailPage({ slug, onEnquireService }: ServiceDetailPageP
 
               {service.targetCustomers && (
                 <div>
-                  <h3 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+                  <h3 className="font-serif text-xl font-bold text-[#073B5C]">
                     Establishments We Serve
                   </h3>
                   <div className="mt-4 flex flex-wrap gap-2">
@@ -112,7 +112,7 @@ export function ServiceDetailPage({ slug, onEnquireService }: ServiceDetailPageP
               )}
 
               <div>
-                <h3 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+                <h3 className="font-serif text-xl font-bold text-[#073B5C]">
                   Service Questions
                 </h3>
                 <div className="mt-4">
@@ -134,7 +134,7 @@ export function ServiceDetailPage({ slug, onEnquireService }: ServiceDetailPageP
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                   Service Scope
                 </p>
-                <h3 className="mt-1 font-[Manrope] text-xl font-bold text-[#073B5C]">
+                <h3 className="mt-1 font-serif text-xl font-bold text-[#073B5C]">
                   Included Under {service.name}
                 </h3>
                 <ul className="mt-4 space-y-2.5 text-sm text-[#172B3A]">

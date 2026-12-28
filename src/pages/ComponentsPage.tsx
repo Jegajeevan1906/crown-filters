@@ -103,7 +103,7 @@ export function ComponentsPage({ onOpenConsultation }: ComponentsPageProps) {
                 </div>
 
                 <div className="flex flex-1 flex-col p-6">
-                  <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">{comp.name}</h2>
+                  <h2 className="font-serif text-xl font-bold text-[#073B5C]">{comp.name}</h2>
 
                   <dl className="mt-4 space-y-3 text-xs leading-relaxed">
                     <div>
@@ -139,7 +139,7 @@ export function ComponentsPage({ onOpenConsultation }: ComponentsPageProps) {
           {/* Bottom CTA */}
           <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#DCE7ED] bg-[#073B5C] p-7 text-white sm:flex-row sm:items-center sm:p-9">
             <div>
-              <h2 className="font-[Manrope] text-2xl font-bold text-white">
+              <h2 className="font-serif text-2xl font-bold text-white">
                 Looking for Genuine Replacement Cartridges or Component Diagnostics?
               </h2>
               <p className="mt-1.5 text-sm text-[#DCE7ED]">

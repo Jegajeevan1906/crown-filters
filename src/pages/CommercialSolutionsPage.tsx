@@ -116,7 +116,7 @@ export function CommercialSolutionsPage() {
           {/* Intro + photo */}
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             <div className="space-y-5 lg:col-span-6">
-              <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C] sm:text-3xl">
+              <h2 className="font-serif text-2xl font-bold text-[#073B5C] sm:text-3xl">
                 Capacity Planning Grounded in Operational Reality.
               </h2>
               <p className="text-base leading-relaxed text-[#172B3A]">
@@ -166,7 +166,7 @@ export function CommercialSolutionsPage() {
                 <span className="text-xs font-bold tracking-[0.12em] text-[#1261A0]">
                   0{idx + 1}
                 </span>
-                <h3 className="mt-2 font-[Manrope] text-lg font-bold text-[#073B5C]">
+                <h3 className="mt-2 font-serif text-lg font-bold text-[#073B5C]">
                   {cap.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#64748B]">{cap.desc}</p>
@@ -184,7 +184,7 @@ export function CommercialSolutionsPage() {
                 <Building2 className="h-4 w-4" />
                 Commercial Consultation
               </span>
-              <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C] sm:text-3xl">
+              <h2 className="font-serif text-2xl font-bold text-[#073B5C] sm:text-3xl">
                 Discuss Your Commercial Requirement.
               </h2>
               <p className="text-sm leading-relaxed text-[#64748B]">
@@ -225,7 +225,7 @@ export function CommercialSolutionsPage() {
               {receipt ? (
                 <div className="py-6">
                   <CheckCircle2 className="h-10 w-10 text-[#1261A0]" />
-                  <h3 className="mt-3 font-[Manrope] text-xl font-bold text-[#073B5C]">
+                  <h3 className="mt-3 font-serif text-xl font-bold text-[#073B5C]">
                     Commercial Enquiry Received
                   </h3>
                   <p className="mt-2 text-sm text-[#64748B]">

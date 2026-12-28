@@ -41,7 +41,7 @@ export function Footer() {
 
           {/* Services */}
           <div className="lg:col-span-3">
-            <h3 className="font-[Manrope] text-sm font-bold uppercase tracking-[0.12em] text-[#80DDE5]">
+            <h3 className="font-serif text-sm font-bold uppercase tracking-[0.12em] text-[#80DDE5]">
               Our Services
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-[#DCE7ED]">
@@ -62,7 +62,7 @@ export function Footer() {
 
           {/* Explore */}
           <div className="lg:col-span-2">
-            <h3 className="font-[Manrope] text-sm font-bold uppercase tracking-[0.12em] text-[#80DDE5]">
+            <h3 className="font-serif text-sm font-bold uppercase tracking-[0.12em] text-[#80DDE5]">
               Explore
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-[#DCE7ED]">
@@ -96,7 +96,7 @@ export function Footer() {
 
           {/* Bengaluru & editable contact details */}
           <div className="lg:col-span-3">
-            <h3 className="font-[Manrope] text-sm font-bold uppercase tracking-[0.12em] text-[#80DDE5]">
+            <h3 className="font-serif text-sm font-bold uppercase tracking-[0.12em] text-[#80DDE5]">
               Bengaluru Consultation Desk
             </h3>
             <ul className="mt-4 space-y-3 text-xs leading-relaxed text-[#DCE7ED]">

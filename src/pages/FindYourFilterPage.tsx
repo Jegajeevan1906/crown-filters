@@ -32,7 +32,7 @@ export function FindYourFilterPage() {
           <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
             <div className="crown-surface rounded-xl border border-[#C6DAEA] p-5">
               <Droplets className="h-5 w-5 text-[#1261A0]" />
-              <h2 className="mt-3 font-[Manrope] text-sm font-bold text-[#073B5C]">
+              <h2 className="mt-3 font-serif text-sm font-bold text-[#073B5C]">
                 No Automatic RO Bias
               </h2>
               <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">
@@ -42,7 +42,7 @@ export function FindYourFilterPage() {
             </div>
             <div className="crown-surface rounded-xl border border-[#C6DAEA] p-5">
               <ShieldCheck className="h-5 w-5 text-[#1261A0]" />
-              <h2 className="mt-3 font-[Manrope] text-sm font-bold text-[#073B5C]">
+              <h2 className="mt-3 font-serif text-sm font-bold text-[#073B5C]">
                 Honest Technical Limits
               </h2>
               <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">
@@ -52,7 +52,7 @@ export function FindYourFilterPage() {
             </div>
             <div className="crown-surface rounded-xl border border-[#C6DAEA] p-5">
               <CheckCircle2 className="h-5 w-5 text-[#1261A0]" />
-              <h2 className="mt-3 font-[Manrope] text-sm font-bold text-[#073B5C]">
+              <h2 className="mt-3 font-serif text-sm font-bold text-[#073B5C]">
                 Domestic &amp; Commercial Paths
               </h2>
               <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">

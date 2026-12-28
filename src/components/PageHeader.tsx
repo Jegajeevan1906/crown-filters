@@ -36,7 +36,7 @@ export function PageHeader({ eyebrow, title, subtitle, breadcrumbs }: PageHeader
         <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#1261A0]">
           {eyebrow}
         </p>
-        <h1 className="mt-2 max-w-3xl font-[Manrope] text-3xl font-extrabold tracking-tight text-[#073B5C] sm:text-4xl">
+        <h1 className="mt-2 max-w-3xl font-serif text-3xl font-extrabold tracking-tight text-[#073B5C] sm:text-4xl">
           {title}
         </h1>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#64748B]">{subtitle}</p>

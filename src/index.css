@@ -1,11 +1,4 @@
 @import "tailwindcss";
-@import "@fontsource/inter/400.css";
-@import "@fontsource/inter/500.css";
-@import "@fontsource/inter/600.css";
-@import "@fontsource/manrope/500.css";
-@import "@fontsource/manrope/600.css";
-@import "@fontsource/manrope/700.css";
-@import "@fontsource/manrope/800.css";
 
 @theme {
   --color-ocean: #073B5C;
@@ -18,21 +11,24 @@
   --color-charcoal: #172B3A;
   --color-silver: #BDD5E8;
 
-  --font-heading: "Manrope", system-ui, -apple-system, sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: "Times New Roman", Times, Georgia, serif;
+  --font-body: "Times New Roman", Times, Georgia, serif;
+  --font-sans: "Times New Roman", Times, Georgia, serif;
+  --font-serif: "Times New Roman", Times, Georgia, serif;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    font-family: var(--font-body);
+    font-family: "Times New Roman", Times, Georgia, serif;
     color: #172B3A;
     background-color: #D5E4F1;
     overflow-x: clip;
   }
 
   body {
-    /* Richer grey + sky-blue mixture with clearly visible cute glossy bubbles */
+    font-family: "Times New Roman", Times, Georgia, serif;
+    /* Grey + sky-blue mixture with clearly visible cute glossy bubbles */
     background-color: #D5E4F1;
     background-image:
       radial-gradient(circle at 14% 12%, rgba(255, 255, 255, 0.55) 0%, transparent 40%),
@@ -44,9 +40,13 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-heading);
+    font-family: "Times New Roman", Times, Georgia, serif;
     color: #073B5C;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.005em;
+  }
+
+  button, input, select, textarea {
+    font-family: inherit;
   }
 }
 
@@ -81,23 +81,21 @@
   animation: ripplePulse 2.8s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
 }
 
-/* Translucent frosted sky-grey surfaces so bubbles remain visible across cards and panels */
+/* Translucent frosted sky-grey surfaces (no backdrop-filter to keep bubbles crisp and avoid mobile stacking bugs) */
 .crown-surface {
-  background-color: rgba(232, 242, 250, 0.68);
+  background-color: rgba(232, 242, 250, 0.72);
   background-image: linear-gradient(
     145deg,
-    rgba(241, 248, 253, 0.72) 0%,
+    rgba(241, 248, 253, 0.75) 0%,
     rgba(218, 234, 246, 0.68) 100%
   );
-  backdrop-filter: blur(5px);
 }
 
 .crown-card {
-  background-color: rgba(233, 242, 250, 0.72);
+  background-color: rgba(233, 242, 250, 0.74);
   background-image:
     radial-gradient(circle at 88% 14%, rgba(54, 191, 208, 0.16) 0%, transparent 45%),
     linear-gradient(160deg, rgba(242, 248, 253, 0.76) 0%, rgba(219, 234, 246, 0.68) 100%);
-  backdrop-filter: blur(4px);
   border: 1px solid #BDD5E8;
   border-radius: 0.625rem;
   box-shadow: 0 4px 14px -4px rgba(7, 59, 92, 0.09);
@@ -110,7 +108,7 @@
 }
 
 .crown-input {
-  background-color: rgba(241, 247, 252, 0.88);
+  background-color: rgba(241, 247, 252, 0.9);
   border-color: #B9D2E5;
   color: #172B3A;
 }

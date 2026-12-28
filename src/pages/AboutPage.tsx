@@ -34,7 +34,7 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
             <div className="space-y-5 text-base leading-relaxed text-[#172B3A] lg:col-span-7">
-              <p className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+              <p className="font-serif text-xl font-bold text-[#073B5C]">
                 Understand the water. Understand the need. Recommend the right solution.
               </p>
               <p>
@@ -87,7 +87,7 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
                   },
                 ].map((pillar) => (
                   <div key={pillar.title} className="crown-card p-5">
-                    <div className="flex items-center gap-2 font-[Manrope] text-sm font-bold text-[#073B5C]">
+                    <div className="flex items-center gap-2 font-serif text-sm font-bold text-[#073B5C]">
                       <CheckCircle2 className="h-4 w-4 text-[#36BFD0]" />
                       {pillar.title}
                     </div>
@@ -109,7 +109,7 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
                     <Droplets className="h-4 w-4 text-[#36BFD0]" />
                     Core Principle
                   </div>
-                  <p className="mt-2 font-[Manrope] text-lg font-bold text-[#073B5C]">
+                  <p className="mt-2 font-serif text-lg font-bold text-[#073B5C]">
                     &ldquo;Your water has a story. Let&apos;s understand it before choosing its
                     solution.&rdquo;
                   </p>

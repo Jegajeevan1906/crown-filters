@@ -84,7 +84,7 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
             {/* Right educational overview */}
             <div className="space-y-8 lg:col-span-7">
               <div>
-                <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
+                <h2 className="font-serif text-2xl font-bold text-[#073B5C]">
                   Understanding {brand.name} for Your Water Source
                 </h2>
                 <p className="mt-3 text-base leading-relaxed text-[#172B3A]">{brand.overview}</p>
@@ -92,7 +92,7 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
 
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
                 <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-5">
-                  <h3 className="font-[Manrope] text-sm font-bold uppercase tracking-[0.1em] text-[#1261A0]">
+                  <h3 className="font-serif text-sm font-bold uppercase tracking-[0.1em] text-[#1261A0]">
                     Available Purifier Categories
                   </h3>
                   <ul className="mt-3 space-y-2 text-sm text-[#172B3A]">
@@ -106,7 +106,7 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
                 </div>
 
                 <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-5">
-                  <h3 className="font-[Manrope] text-sm font-bold uppercase tracking-[0.1em] text-[#1261A0]">
+                  <h3 className="font-serif text-sm font-bold uppercase tracking-[0.1em] text-[#1261A0]">
                     Notable Technologies
                   </h3>
                   <ul className="mt-3 space-y-2 text-sm text-[#172B3A]">
@@ -121,7 +121,7 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
               </div>
 
               <div>
-                <h3 className="font-[Manrope] text-lg font-bold text-[#073B5C]">
+                <h3 className="font-serif text-lg font-bold text-[#073B5C]">
                   Where {brand.name} Typically Fits Well
                 </h3>
                 <ul className="mt-3 space-y-2.5 text-sm text-[#172B3A]">
@@ -182,7 +182,7 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
           {/* Explore other brands */}
           <div className="mt-16 border-t border-[#DCE7ED] pt-12">
             <div className="flex items-center justify-between">
-              <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+              <h2 className="font-serif text-xl font-bold text-[#073B5C]">
                 Compare Other Brands
               </h2>
               <Link
@@ -205,7 +205,7 @@ export function BrandDetailPage({ onEnquireBrand }: BrandDetailPageProps) {
                     className="h-16 w-16 shrink-0 object-contain"
                   />
                   <div>
-                    <p className="font-[Manrope] text-sm font-bold text-[#073B5C]">
+                    <p className="font-serif text-sm font-bold text-[#073B5C]">
                       {item.displayName}
                     </p>
                     <p className="mt-1 line-clamp-2 text-xs text-[#64748B]">{item.shortIntro}</p>

@@ -82,7 +82,7 @@ export function WaterJournalPage() {
             <div className="space-y-9">
               {article.sections.map((sec) => (
                 <section key={sec.heading} className="space-y-3">
-                  <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
+                  <h2 className="font-serif text-2xl font-bold text-[#073B5C]">
                     {sec.heading}
                   </h2>
                   {sec.paragraphs?.map((p, idx) => (
@@ -109,7 +109,7 @@ export function WaterJournalPage() {
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#80DDE5]">
                   Next Step
                 </p>
-                <p className="mt-1 font-[Manrope] text-lg font-bold">
+                <p className="mt-1 font-serif text-lg font-bold">
                   Want help applying this to your home or facility water?
                 </p>
               </div>
@@ -124,7 +124,7 @@ export function WaterJournalPage() {
 
             <div className="mt-12 border-t border-[#DCE7ED] pt-8">
               <div className="flex items-center justify-between">
-                <h3 className="font-[Manrope] text-lg font-bold text-[#073B5C]">
+                <h3 className="font-serif text-lg font-bold text-[#073B5C]">
                   More From The Water Journal
                 </h3>
                 <Link
@@ -142,7 +142,7 @@ export function WaterJournalPage() {
                     className="crown-card p-4"
                   >
                     <p className="text-[11px] font-semibold text-[#1261A0]">{other.category}</p>
-                    <p className="mt-1 font-[Manrope] text-sm font-bold text-[#073B5C]">
+                    <p className="mt-1 font-serif text-sm font-bold text-[#073B5C]">
                       {other.title}
                     </p>
                   </Link>
@@ -207,7 +207,7 @@ export function WaterJournalPage() {
                   <span className="font-semibold text-[#1261A0]">{article.category}</span>
                   <span>{article.readTime}</span>
                 </div>
-                <h2 className="mt-3 font-[Manrope] text-xl font-bold leading-snug text-[#073B5C]">
+                <h2 className="mt-3 font-serif text-xl font-bold leading-snug text-[#073B5C]">
                   {article.title}
                 </h2>
                 <p className="mt-2.5 text-sm leading-relaxed text-[#64748B]">{article.excerpt}</p>

@@ -129,7 +129,7 @@ export function HomePage({
                 Not another filter seller. Your water solution partner.
               </p>
 
-              <h1 className="mt-5 font-[Manrope] text-3xl font-extrabold leading-[1.14] tracking-tight text-[#073B5C] sm:text-5xl">
+              <h1 className="mt-5 font-serif text-3xl font-extrabold leading-[1.14] tracking-tight text-[#073B5C] sm:text-5xl">
                 Better Water Begins With Better Decisions.
               </h1>
 
@@ -157,15 +157,15 @@ export function HomePage({
 
               <div className="mt-8 grid grid-cols-1 gap-4 border-t border-[#DCE7ED] pt-6 text-xs sm:grid-cols-3">
                 <div>
-                  <p className="font-[Manrope] font-bold text-[#073B5C]">Source-First Advice</p>
+                  <p className="font-serif font-bold text-[#073B5C]">Source-First Advice</p>
                   <p className="mt-0.5 text-[#64748B]">Borewell, tanker &amp; municipal nuance</p>
                 </div>
                 <div>
-                  <p className="font-[Manrope] font-bold text-[#073B5C]">Multi-Brand Neutral</p>
+                  <p className="font-serif font-bold text-[#073B5C]">Multi-Brand Neutral</p>
                   <p className="mt-0.5 text-[#64748B]">9 leading brands compared honestly</p>
                 </div>
                 <div>
-                  <p className="font-[Manrope] font-bold text-[#073B5C]">End-to-End Care</p>
+                  <p className="font-serif font-bold text-[#073B5C]">End-to-End Care</p>
                   <p className="mt-0.5 text-[#64748B]">Install, service, relocate &amp; soften</p>
                 </div>
               </div>
@@ -216,7 +216,7 @@ export function HomePage({
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
                 About Crown Filters
               </p>
-              <h2 className="mt-2 font-[Manrope] text-3xl font-bold leading-tight text-[#073B5C] sm:text-4xl">
+              <h2 className="mt-2 font-serif text-3xl font-bold leading-tight text-[#073B5C] sm:text-4xl">
                 Water Is Not One-Size-Fits-All. Neither Are We.
               </h2>
 
@@ -278,7 +278,7 @@ export function HomePage({
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
                 Our Services
               </p>
-              <h2 className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C] sm:text-4xl">
+              <h2 className="mt-2 font-serif text-3xl font-bold text-[#073B5C] sm:text-4xl">
                 Clean water is essential. Choosing and maintaining the system should feel simple.
               </h2>
             </div>
@@ -299,13 +299,13 @@ export function HomePage({
       </section>
 
       {/* 4. FIND YOUR PERFECT WATER FILTER — INTERACTIVE QUESTIONNAIRE */}
-      <section id="find-filter-section" className="bg-transparent py-16 sm:py-20">
+      <section id="find-filter-section" className="scroll-mt-20 bg-transparent py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
               Find Your Perfect Water Filter
             </p>
-            <h2 className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C] sm:text-4xl">
+            <h2 className="mt-2 font-serif text-3xl font-bold text-[#073B5C] sm:text-4xl">
               Good filtration starts with good questions.
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-[#64748B] sm:text-base">
@@ -325,7 +325,7 @@ export function HomePage({
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
               Why Crown Filters?
             </p>
-            <h2 className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C] sm:text-4xl">
+            <h2 className="mt-2 font-serif text-3xl font-bold text-[#073B5C] sm:text-4xl">
               Not More Filters. Better Decisions.
             </h2>
             <p className="mt-3 text-base text-[#64748B]">
@@ -343,11 +343,11 @@ export function HomePage({
                     <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[#F3F8FA] text-[#1261A0]">
                       <Icon className="h-5 w-5" />
                     </span>
-                    <span className="font-[Manrope] text-xs font-extrabold tracking-[0.14em] text-[#64748B]">
+                    <span className="font-serif text-xs font-extrabold tracking-[0.14em] text-[#64748B]">
                       {item.number}
                     </span>
                   </div>
-                  <h3 className="mt-4 font-[Manrope] text-lg font-bold text-[#073B5C]">
+                  <h3 className="mt-4 font-serif text-lg font-bold text-[#073B5C]">
                     {item.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#64748B]">{item.copy}</p>
@@ -365,7 +365,7 @@ export function HomePage({
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
               How Our Process Works
             </p>
-            <h2 className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C] sm:text-4xl">
+            <h2 className="mt-2 font-serif text-3xl font-bold text-[#073B5C] sm:text-4xl">
               Your purifier shouldn&apos;t be a guessing game.
             </h2>
           </div>
@@ -384,7 +384,7 @@ export function HomePage({
                     <ArrowRight className="hidden h-4 w-4 text-[#36BFD0] md:block" />
                   )}
                 </div>
-                <h3 className="mt-3 font-[Manrope] text-xl font-extrabold text-[#073B5C]">
+                <h3 className="mt-3 font-serif text-xl font-extrabold text-[#073B5C]">
                   {step.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#64748B]">{step.detail}</p>
@@ -402,7 +402,7 @@ export function HomePage({
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
                 Multi-Brand Guidance
               </p>
-              <h2 className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C] sm:text-4xl">
+              <h2 className="mt-2 font-serif text-3xl font-bold text-[#073B5C] sm:text-4xl">
                 Your Favourite Brands. Our Focus on the Right Fit.
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#64748B] sm:text-base">
@@ -428,7 +428,7 @@ export function HomePage({
 
           <div className="crown-surface mt-10 flex flex-col items-start justify-between gap-4 rounded-xl border border-[#C6DAEA] p-6 sm:flex-row sm:items-center sm:p-8">
             <div>
-              <h3 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+              <h3 className="font-serif text-xl font-bold text-[#073B5C]">
                 Not Sure Which Brand to Choose?
               </h3>
               <p className="mt-1 text-sm text-[#64748B]">
@@ -461,7 +461,7 @@ export function HomePage({
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
                 Inside the Purifier
               </p>
-              <h2 className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C] sm:text-4xl">
+              <h2 className="mt-2 font-serif text-3xl font-bold text-[#073B5C] sm:text-4xl">
                 Good Water Is a System, Not a Single Component.
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#64748B] sm:text-base">
@@ -492,7 +492,7 @@ export function HomePage({
                   <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#1261A0]">
                     {comp.category}
                   </p>
-                  <h3 className="mt-1 font-[Manrope] text-base font-bold text-[#073B5C]">
+                  <h3 className="mt-1 font-serif text-base font-bold text-[#073B5C]">
                     {comp.name}
                   </h3>
                   <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#64748B]">
@@ -514,7 +514,7 @@ export function HomePage({
                 <Sparkles className="h-3.5 w-3.5 text-[#36BFD0]" />
                 Commercial &amp; Institutional Water Treatment
               </span>
-              <h2 className="mt-2 font-[Manrope] text-2xl font-bold text-[#073B5C] sm:text-3xl">
+              <h2 className="mt-2 font-serif text-2xl font-bold text-[#073B5C] sm:text-3xl">
                 Water Solutions Built for More Than a Household.
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#64748B] sm:text-base">
@@ -565,7 +565,7 @@ export function HomePage({
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
                 The Water Journal
               </p>
-              <h2 className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C]">
+              <h2 className="mt-2 font-serif text-3xl font-bold text-[#073B5C]">
                 Practical Water Guides Without the Jargon.
               </h2>
             </div>
@@ -584,7 +584,7 @@ export function HomePage({
                   <span className="font-semibold text-[#1261A0]">{article.category}</span>
                   <span>{article.readTime}</span>
                 </div>
-                <h3 className="mt-3 font-[Manrope] text-lg font-bold text-[#073B5C]">
+                <h3 className="mt-3 font-serif text-lg font-bold text-[#073B5C]">
                   {article.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#64748B]">{article.excerpt}</p>
@@ -607,7 +607,7 @@ export function HomePage({
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
               Frequently Asked Questions
             </p>
-            <h2 className="mt-2 font-[Manrope] text-3xl font-bold text-[#073B5C]">
+            <h2 className="mt-2 font-serif text-3xl font-bold text-[#073B5C]">
               Water problems are complicated enough. Choosing a filter shouldn&apos;t be.
             </h2>
           </div>

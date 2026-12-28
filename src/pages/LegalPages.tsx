@@ -26,7 +26,7 @@ export function PrivacyPolicyPage() {
       <section className="bg-transparent py-10 sm:py-14">
         <div className="mx-auto max-w-4xl space-y-6 px-4 text-sm leading-relaxed text-[#172B3A] sm:px-6 lg:px-8">
           <div className="space-y-2">
-            <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+            <h2 className="font-serif text-xl font-bold text-[#073B5C]">
               1. Information We Collect
             </h2>
             <p>
@@ -37,7 +37,7 @@ export function PrivacyPolicyPage() {
             </p>
           </div>
           <div className="space-y-2">
-            <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+            <h2 className="font-serif text-xl font-bold text-[#073B5C]">
               2. How Information Is Used
             </h2>
             <p>
@@ -47,7 +47,7 @@ export function PrivacyPolicyPage() {
             </p>
           </div>
           <div className="space-y-2">
-            <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+            <h2 className="font-serif text-xl font-bold text-[#073B5C]">
               3. Demo Mode vs Production Storage
             </h2>
             <p>
@@ -58,7 +58,7 @@ export function PrivacyPolicyPage() {
             </p>
           </div>
           <div className="space-y-2">
-            <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+            <h2 className="font-serif text-xl font-bold text-[#073B5C]">
               4. Analytics &amp; Measurement
             </h2>
             <p>
@@ -96,7 +96,7 @@ export function TermsPage() {
       <section className="bg-transparent py-10 sm:py-14">
         <div className="mx-auto max-w-4xl space-y-6 px-4 text-sm leading-relaxed text-[#172B3A] sm:px-6 lg:px-8">
           <div className="space-y-2">
-            <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+            <h2 className="font-serif text-xl font-bold text-[#073B5C]">
               1. Preliminary Filtration Suggestions
             </h2>
             <p>
@@ -107,7 +107,7 @@ export function TermsPage() {
             </p>
           </div>
           <div className="space-y-2">
-            <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+            <h2 className="font-serif text-xl font-bold text-[#073B5C]">
               2. Brand Trademarks &amp; Independence
             </h2>
             <p>
@@ -118,7 +118,7 @@ export function TermsPage() {
             </p>
           </div>
           <div className="space-y-2">
-            <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
+            <h2 className="font-serif text-xl font-bold text-[#073B5C]">
               3. Business Details &amp; Service Coverage
             </h2>
             <p>
@@ -145,7 +145,7 @@ export function NotFoundPage() {
       <section className="flex min-h-[60vh] items-center justify-center bg-transparent px-4 py-20">
         <div className="crown-surface max-w-md rounded-xl border border-[#C6DAEA] p-8 text-center">
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1261A0]">404</p>
-          <h1 className="mt-2 font-[Manrope] text-2xl font-bold text-[#073B5C]">
+          <h1 className="mt-2 font-serif text-2xl font-bold text-[#073B5C]">
             This Page Isn&apos;t in the Flow
           </h1>
           <p className="mt-2 text-sm text-[#64748B]">

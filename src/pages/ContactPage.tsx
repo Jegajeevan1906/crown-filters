@@ -33,7 +33,7 @@ export function ContactPage() {
             {/* Business details & direct channels */}
             <div className="space-y-6 lg:col-span-6">
               <div className="crown-surface rounded-xl border border-[#C6DAEA] p-5 shadow-sm sm:p-8">
-                <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
+                <h2 className="font-serif text-2xl font-bold text-[#073B5C]">
                   {BUSINESS_CONFIG.brandName}
                 </h2>
                 <p className="mt-1 text-xs font-medium text-[#1261A0]">
@@ -140,7 +140,7 @@ export function ContactPage() {
 
               {/* Transparent local SEO target area matrix */}
               <div className="crown-surface rounded-xl border border-[#C6DAEA] p-6">
-                <h3 className="font-[Manrope] text-base font-bold text-[#073B5C]">
+                <h3 className="font-serif text-base font-bold text-[#073B5C]">
                   Target Bengaluru Service Areas (Verification Pending)
                 </h3>
                 <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
@@ -181,7 +181,7 @@ export function ContactPage() {
               </div>
 
               <div className="crown-surface rounded-xl border border-[#C6DAEA] p-6">
-                <h3 className="font-[Manrope] text-base font-bold text-[#073B5C]">
+                <h3 className="font-serif text-base font-bold text-[#073B5C]">
                   Looking for Commercial Water Treatment?
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">

@@ -29,7 +29,7 @@ export function ServiceCard({ service, onEnquire }: ServiceCardProps) {
       </div>
 
       <div className="flex flex-1 flex-col p-5 sm:p-6">
-        <h3 className="font-[Manrope] text-lg font-bold leading-snug text-[#073B5C]">
+        <h3 className="font-serif text-lg font-bold leading-snug text-[#073B5C]">
           {service.heading}
         </h3>
         <p className="mt-2.5 text-sm leading-relaxed text-[#64748B]">{service.description}</p>

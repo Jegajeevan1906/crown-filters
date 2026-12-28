@@ -59,7 +59,7 @@ export function ServicesPage({ onEnquireService }: ServicesPageProps) {
 
           <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-7 sm:flex-row sm:items-center sm:p-9">
             <div>
-              <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
+              <h2 className="font-serif text-2xl font-bold text-[#073B5C]">
                 Need Help Understanding Which Service or Replacement Component Fits?
               </h2>
               <p className="mt-1.5 text-sm text-[#64748B]">

@@ -48,7 +48,7 @@ export function FaqAccordion({ items, showCategories = false }: FaqAccordionProp
                 onClick={() => setOpenId(isOpen ? null : item.id)}
                 className="flex w-full items-center justify-between gap-4 px-5 py-4.5 text-left transition hover:bg-[#DCE8F2]/60 sm:px-6"
               >
-                <span className="font-[Manrope] text-[15px] font-bold text-[#073B5C] sm:text-base">
+                <span className="font-serif text-[15px] font-bold text-[#073B5C] sm:text-base">
                   {item.question}
                 </span>
                 <ChevronDown
