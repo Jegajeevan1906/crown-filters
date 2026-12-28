@@ -396,16 +396,16 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                           setForm((prev) => ({ ...prev, waterSource: opt.id }));
                           setError('');
                         }}
-                        className={`flex flex-col items-start rounded-lg border p-4 text-left transition ${
+                        className={`flex min-h-[52px] w-full flex-col items-start justify-center rounded-lg border p-3.5 text-left transition sm:p-4 ${
                           selected
                             ? 'border-[#1261A0] bg-[#F3F8FA] ring-2 ring-[#36BFD0]/35'
                             : 'border-[#DCE7ED] bg-white hover:border-[#80DDE5]'
                         }`}
                       >
-                        <span className="font-[Manrope] text-sm font-bold text-[#073B5C]">
+                        <span className="font-[Manrope] text-sm font-bold leading-snug text-[#073B5C]">
                           {opt.label}
                         </span>
-                        <span className="mt-1 text-xs text-[#64748B]">{opt.hint}</span>
+                        <span className="mt-1 text-xs leading-relaxed text-[#64748B]">{opt.hint}</span>
                       </button>
                     );
                   })}
@@ -430,15 +430,15 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         key={opt.id}
                         type="button"
                         onClick={() => toggleProblem(opt.id)}
-                        className={`flex items-center justify-between rounded-lg border px-4 py-3.5 text-left text-sm font-medium transition ${
+                        className={`flex min-h-[48px] w-full items-center justify-between gap-3 rounded-lg border px-4 py-3.5 text-left text-sm font-medium transition ${
                           checked
                             ? 'border-[#1261A0] bg-[#F3F8FA] font-semibold text-[#073B5C]'
                             : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
                         }`}
                       >
-                        <span>{opt.label}</span>
+                        <span className="leading-snug">{opt.label}</span>
                         <span
-                          className={`flex h-5 w-5 items-center justify-center rounded border ${
+                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border ${
                             checked
                               ? 'border-[#073B5C] bg-[#073B5C] text-white'
                               : 'border-[#DCE7ED]'
@@ -473,7 +473,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                           setForm((prev) => ({ ...prev, usagePlace: opt.id }));
                           setError('');
                         }}
-                        className={`rounded-lg border px-4 py-3.5 text-left text-sm font-semibold transition ${
+                        className={`min-h-[48px] w-full rounded-lg border px-4 py-3.5 text-left text-sm font-semibold leading-snug transition ${
                           selected
                             ? 'border-[#1261A0] bg-[#F3F8FA] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
                             : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
@@ -507,7 +507,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                           setForm((prev) => ({ ...prev, requirement: opt.id }));
                           setError('');
                         }}
-                        className={`rounded-lg border px-4 py-3.5 text-left text-sm font-semibold transition ${
+                        className={`min-h-[48px] w-full rounded-lg border px-4 py-3.5 text-left text-sm font-semibold leading-snug transition ${
                           selected
                             ? 'border-[#1261A0] bg-[#F3F8FA] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
                             : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
@@ -564,14 +564,14 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         }));
                         setError('');
                       }}
-                      className={`flex items-center gap-3 rounded-lg border px-4 py-3 text-sm font-semibold transition ${
+                      className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border px-4 py-3 text-left text-sm font-semibold leading-snug transition ${
                         form.commercialNeedsAssessment
                           ? 'border-[#1261A0] bg-[#F3F8FA] text-[#073B5C]'
                           : 'border-[#DCE7ED] bg-white text-[#172B3A]'
                       }`}
                     >
                       <span
-                        className={`flex h-5 w-5 items-center justify-center rounded border ${
+                        className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border ${
                           form.commercialNeedsAssessment
                             ? 'border-[#073B5C] bg-[#073B5C] text-white'
                             : 'border-[#DCE7ED]'
@@ -579,7 +579,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                       >
                         {form.commercialNeedsAssessment && <Check className="h-3.5 w-3.5" />}
                       </span>
-                      Not sure &mdash; include an expert capacity assessment
+                      <span>Not sure &mdash; include an expert capacity assessment</span>
                     </button>
                   </div>
                 ) : (
@@ -594,7 +594,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                             setForm((prev) => ({ ...prev, householdSize: opt.id }));
                             setError('');
                           }}
-                          className={`rounded-lg border px-4 py-4 text-left text-sm font-semibold transition ${
+                          className={`min-h-[48px] w-full rounded-lg border px-4 py-3.5 text-left text-sm font-semibold leading-snug transition ${
                             selected
                               ? 'border-[#1261A0] bg-[#F3F8FA] text-[#073B5C] ring-2 ring-[#36BFD0]/35'
                               : 'border-[#DCE7ED] bg-white text-[#172B3A] hover:border-[#80DDE5]'
@@ -695,7 +695,7 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                         className="w-full rounded-lg border border-[#DCE7ED] px-3.5 py-2.5 text-sm outline-none focus:border-[#1261A0] focus:ring-2 focus:ring-[#36BFD0]/25"
                       />
                     </div>
-                    <div className="grid grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                       <div>
                         <label className="mb-1 block text-xs font-semibold text-[#172B3A]">
                           PIN Code *
@@ -754,17 +754,17 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                     </p>
                   )}
 
-                  <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
+                  <div className="flex flex-col-reverse gap-3 pt-2 sm:flex-row sm:items-center sm:justify-between">
                     <button
                       type="button"
                       onClick={handleBack}
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCE7ED] px-4 py-2.5 text-sm font-semibold text-[#172B3A] hover:bg-[#F3F8FA]"
+                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-lg border border-[#DCE7ED] px-4 py-2.5 text-sm font-semibold text-[#172B3A] hover:bg-[#F3F8FA] sm:w-auto"
                     >
                       <ArrowLeft className="h-4 w-4" />
                       Back
                     </button>
 
-                    <div className="flex flex-wrap gap-3">
+                    <div className="flex flex-col gap-3 sm:flex-row">
                       <a
                         href={buildWhatsAppLink(summaryWhatsAppText)}
                         target="_blank"
@@ -774,16 +774,16 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                             label: 'wizard_step6_whatsapp',
                           })
                         }
-                        className="inline-flex items-center gap-2 rounded-lg border border-[#1261A0] px-4 py-2.5 text-sm font-semibold text-[#073B5C] transition hover:bg-[#F3F8FA]"
+                        className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-[#1261A0] px-4 py-2.5 text-sm font-semibold text-[#073B5C] transition hover:bg-[#F3F8FA] sm:w-auto"
                       >
-                        <MessageCircle className="h-4 w-4 text-[#1261A0]" />
-                        Talk to Our Expert on WhatsApp
+                        <MessageCircle className="h-4 w-4 shrink-0 text-[#1261A0]" />
+                        <span>Talk to Our Expert on WhatsApp</span>
                       </a>
 
                       <button
                         type="submit"
                         disabled={submitting}
-                        className="inline-flex items-center gap-2 rounded-lg bg-[#073B5C] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#1261A0] disabled:opacity-60"
+                        className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg bg-[#073B5C] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#1261A0] disabled:opacity-60 sm:w-auto"
                       >
                         {submitting ? 'Submitting...' : 'Submit My Requirements'}
                       </button>
@@ -795,13 +795,13 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
 
             {/* Navigation controls for steps 1–5 */}
             {step < 6 && (
-              <div className="mt-7 flex items-center justify-between border-t border-[#DCE7ED] pt-5">
+              <div className="mt-7 flex flex-col gap-3 border-t border-[#DCE7ED] pt-5 sm:flex-row sm:items-center sm:justify-between">
                 <div>
                   {step > 1 && (
                     <button
                       type="button"
                       onClick={handleBack}
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCE7ED] px-4 py-2.5 text-sm font-semibold text-[#172B3A] hover:bg-[#F3F8FA]"
+                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-lg border border-[#DCE7ED] px-4 py-2.5 text-sm font-semibold text-[#172B3A] hover:bg-[#F3F8FA] sm:w-auto"
                     >
                       <ArrowLeft className="h-4 w-4" />
                       Back
@@ -809,12 +809,12 @@ export function FilterFinderWizard({ compactHeading = false }: FilterFinderWizar
                   )}
                 </div>
 
-                <div className="flex items-center gap-3">
+                <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:gap-3">
                   {error && <span className="text-xs font-medium text-red-600">{error}</span>}
                   <button
                     type="button"
                     onClick={handleNext}
-                    className="inline-flex items-center gap-2 rounded-lg bg-[#073B5C] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#1261A0]"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg bg-[#073B5C] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#1261A0] sm:w-auto"
                   >
                     Continue
                     <ArrowRight className="h-4 w-4" />

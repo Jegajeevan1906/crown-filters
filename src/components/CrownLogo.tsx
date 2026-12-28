@@ -8,7 +8,7 @@ export function CrownLogo({ variant = 'default', className = '' }: CrownLogoProp
 
   return (
     <span
-      className={`inline-flex items-center gap-2.5 select-none ${
+      className={`inline-flex items-center gap-2 select-none sm:gap-2.5 ${
         isLight ? 'rounded-lg bg-white px-3 py-1.5 shadow-sm' : ''
       } ${className}`}
     >
@@ -16,12 +16,12 @@ export function CrownLogo({ variant = 'default', className = '' }: CrownLogoProp
         src="/images/crown-emblem.webp"
         alt=""
         aria-hidden="true"
-        className="h-10 w-auto shrink-0 object-contain sm:h-11"
+        className="h-8 w-auto shrink-0 object-contain sm:h-11"
       />
       <img
         src="/images/crown-wordmark.webp"
         alt="Crown Filters"
-        className="h-7 w-auto shrink-0 object-contain sm:h-8"
+        className="h-5.5 w-auto shrink-0 object-contain sm:h-8"
       />
     </span>
   );

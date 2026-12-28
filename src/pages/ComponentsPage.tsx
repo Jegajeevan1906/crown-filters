@@ -48,7 +48,7 @@ export function ComponentsPage({ onOpenConsultation }: ComponentsPageProps) {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-white py-16">
+      <section className="bg-transparent py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Important advisory banner */}
           <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-5 text-sm leading-relaxed text-[#172B3A]">
@@ -85,16 +85,21 @@ export function ComponentsPage({ onOpenConsultation }: ComponentsPageProps) {
           <div className="grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-3">
             {visibleComponents.map((comp) => (
               <article key={comp.id} className="crown-card flex h-full flex-col overflow-hidden">
-                <div className="relative flex aspect-[4/3] items-center justify-center border-b border-[#DCE7ED] bg-[#F3F8FA] p-6">
+                <div className="flex items-center justify-between gap-2 border-b border-[#DCE7ED] bg-[#F3F8FA]/80 px-4 py-2.5">
+                  <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-[#1261A0]">
+                    {comp.category}
+                  </span>
+                  <span className="shrink-0 rounded bg-[#073B5C] px-2 py-0.5 text-[10px] font-bold text-white">
+                    {comp.order}
+                  </span>
+                </div>
+                <div className="flex aspect-[4/3] items-center justify-center border-b border-[#DCE7ED] bg-[#F3F8FA]/60 p-6">
                   <img
                     src={comp.image}
                     alt={comp.imageAlt}
                     loading="lazy"
                     className="max-h-52 w-auto object-contain"
                   />
-                  <span className="absolute left-3.5 top-3.5 rounded bg-white/95 px-2.5 py-1 text-[11px] font-bold tracking-[0.1em] text-[#073B5C] border border-[#DCE7ED]">
-                    {comp.order} &bull; {comp.category}
-                  </span>
                 </div>
 
                 <div className="flex flex-1 flex-col p-6">

@@ -27,12 +27,12 @@ export function ContactPage() {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-white py-16">
+      <section className="bg-transparent py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
             {/* Business details & direct channels */}
             <div className="space-y-6 lg:col-span-6">
-              <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-6 sm:p-8">
+              <div className="rounded-xl border border-[#DCE7ED] bg-white p-5 sm:p-8 shadow-sm">
                 <h2 className="font-[Manrope] text-2xl font-bold text-[#073B5C]">
                   {BUSINESS_CONFIG.brandName}
                 </h2>
@@ -44,15 +44,9 @@ export function ContactPage() {
                   <div className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#1261A0]" />
                     <div>
-                      <dt className="font-semibold text-[#073B5C]">
-                        Business Address (Editable Placeholder)
-                      </dt>
-                      <dd className="mt-0.5 text-xs leading-relaxed text-[#64748B]">
-                        {BUSINESS_CONFIG.address.line1}
-                        <br />
-                        Area Reference: {BUSINESS_CONFIG.address.corridorReference}
-                        <br />
-                        {BUSINESS_CONFIG.address.cityStatePin}
+                      <dt className="font-semibold text-[#073B5C]">Address</dt>
+                      <dd className="mt-0.5 text-xs leading-relaxed text-[#172B3A]">
+                        {BUSINESS_CONFIG.address.fullAddress}
                       </dd>
                     </div>
                   </div>
@@ -166,24 +160,23 @@ export function ContactPage() {
               </div>
             </div>
 
-            {/* Google Maps geographical reference placeholder */}
+            {/* Google Maps location */}
             <div className="space-y-6 lg:col-span-6">
-              <div className="overflow-hidden rounded-xl border border-[#DCE7ED] bg-white">
+              <div className="overflow-hidden rounded-xl border border-[#DCE7ED] bg-white shadow-sm">
                 <div className="border-b border-[#DCE7ED] bg-[#F3F8FA] px-5 py-4">
                   <p className="text-xs font-bold text-[#073B5C]">
-                    Google Maps Reference Area (Placeholder Pending Verification)
+                    Crown Filters &mdash; East Bengaluru Location
                   </p>
                   <p className="mt-0.5 text-[11px] leading-relaxed text-[#64748B]">
-                    Geographical reference around 13.0095&deg;N, 77.6622&deg;E (East Bengaluru).
-                    Confirm exact storefront pin before embedding verified business listing.
+                    {BUSINESS_CONFIG.address.fullAddress}
                   </p>
                 </div>
                 <iframe
-                  title="Crown Filters East Bengaluru geographical reference map"
+                  title="Crown Filters B. Channasandra Outer Ring Road location map"
                   src={BUSINESS_CONFIG.address.googleMapsEmbedPlaceholderUrl}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="h-80 w-full border-0 sm:h-96"
+                  className="h-72 w-full border-0 sm:h-96"
                 />
               </div>
 

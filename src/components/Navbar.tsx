@@ -169,7 +169,7 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
 
       {/* Responsive mobile drawer */}
       {mobileOpen && (
-        <div className="fixed inset-x-0 top-[74px] bottom-0 z-40 overflow-y-auto border-t border-[#DCE7ED] bg-white px-4 pb-8 pt-4 xl:hidden">
+        <div className="fixed inset-x-0 top-[74px] bottom-0 z-50 overflow-y-auto border-t border-[#DCE7ED] bg-white px-4 pb-10 pt-4 xl:hidden">
           <nav aria-label="Mobile navigation" className="flex flex-col space-y-1">
             {NAV_LINKS.map((item) => (
               <NavLink
@@ -225,6 +225,13 @@ export function Navbar({ onOpenConsultation }: NavbarProps) {
               >
                 <MessageCircle className="h-4 w-4 text-[#1261A0]" />
                 Talk on WhatsApp
+              </a>
+              <a
+                href="tel:+918919729694"
+                onClick={() => trackConversionEvent('phone_call_click', { label: 'mobile_drawer' })}
+                className="flex w-full items-center justify-center rounded-lg border border-[#DCE7ED] bg-white px-4 py-2.5 text-sm font-semibold text-[#172B3A]"
+              >
+                Call +91 89197 29694
               </a>
             </div>
           </nav>

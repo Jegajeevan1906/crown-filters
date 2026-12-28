@@ -76,8 +76,10 @@ export function SeoHead({
       },
       address: {
         '@type': 'PostalAddress',
+        streetAddress: BUSINESS_CONFIG.address.line1,
         addressLocality: 'Bengaluru',
         addressRegion: 'Karnataka',
+        postalCode: '560043',
         addressCountry: 'IN',
       },
     };

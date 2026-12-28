@@ -23,7 +23,7 @@ export function TestimonialsSection() {
   return (
     <section
       aria-labelledby="testimonials-heading"
-      className="border-t border-[#DCE7ED] bg-white py-20"
+      className="border-t border-[#DCE7ED] bg-transparent py-16 sm:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">

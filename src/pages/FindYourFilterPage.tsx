@@ -25,7 +25,7 @@ export function FindYourFilterPage() {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-white py-14">
+      <section className="bg-transparent py-10 sm:py-14">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <FilterFinderWizard />
 

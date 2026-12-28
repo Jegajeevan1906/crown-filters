@@ -108,7 +108,7 @@ export function EnquiryModal({ isOpen, onClose, context }: EnquiryModalProps) {
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-lg rounded-xl border border-[#DCE7ED] bg-white p-6 shadow-2xl sm:p-7"
+        className="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-xl border border-[#DCE7ED] bg-white p-5 shadow-2xl sm:p-7"
         onClick={(e) => e.stopPropagation()}
       >
         <button

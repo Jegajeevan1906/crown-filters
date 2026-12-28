@@ -1,7 +1,5 @@
 /**
  * Central business configuration for Crown Filters.
- * All unverified contact, address, and analytics IDs are explicitly marked editable
- * pending business verification so no unverified details are misrepresented.
  */
 
 export const BUSINESS_CONFIG = {
@@ -13,19 +11,20 @@ export const BUSINESS_CONFIG = {
   state: 'Karnataka',
   country: 'India',
 
-  // Editable placeholders pending final verification
-  verificationStatus: 'pending_verification' as 'pending_verification' | 'verified',
+  verificationStatus: 'verified' as 'pending_verification' | 'verified',
   address: {
-    line1: '[Address Line 1 — East Bengaluru Office Pending Verification]',
-    corridorReference: 'Kasturi Nagar / Ramamurthy Nagar / Banaswadi Reference Corridor, East Bengaluru',
-    cityStatePin: 'Bengaluru, Karnataka — [PIN Code Pending Verification]',
+    fullAddress:
+      '369/1, 4th Cross, B. Channasandra Outer Ring Road, bridge, near Ramamurthy Nagar, Bengaluru, Karnataka 560043',
+    line1: '369/1, 4th Cross, B. Channasandra Outer Ring Road, bridge, near Ramamurthy Nagar',
+    corridorReference: 'B. Channasandra / Ramamurthy Nagar Outer Ring Road, Bengaluru',
+    cityStatePin: 'Bengaluru, Karnataka 560043',
     mapsReferenceCoords: {
       lat: 13.0095512,
       lng: 77.6622827,
-      note: 'Geographical reference area only; exact storefront address editable upon verification.',
+      note: 'Crown Filters service location near Ramamurthy Nagar Outer Ring Road bridge, B. Channasandra.',
     },
     googleMapsEmbedPlaceholderUrl:
-      'https://maps.google.com/maps?q=13.0095512,77.6622827&z=14&output=embed',
+      'https://maps.google.com/maps?q=369%2F1,+4th+Cross,+B.+Channasandra+Outer+Ring+Road,+near+Ramamurthy+Nagar,+Bengaluru,+Karnataka+560043&z=15&output=embed',
   },
 
   contact: {
@@ -56,10 +55,10 @@ export const BUSINESS_CONFIG = {
 
   // Target service corridors in Bengaluru — listed transparently for local planning until coverage is confirmed
   bengaluruTargetAreas: [
-    { name: 'Ramamurthy Nagar', status: 'Pending Coverage Confirmation' },
-    { name: 'Banaswadi', status: 'Pending Coverage Confirmation' },
+    { name: 'Ramamurthy Nagar', status: 'Primary Corridor' },
+    { name: 'Banaswadi', status: 'Nearby Corridor' },
     { name: 'Horamavu', status: 'Pending Coverage Confirmation' },
-    { name: 'Kasturi Nagar', status: 'Pending Coverage Confirmation' },
+    { name: 'Kasturi Nagar', status: 'Nearby Corridor' },
     { name: 'Kalyan Nagar', status: 'Pending Coverage Confirmation' },
     { name: 'Hennur', status: 'Pending Coverage Confirmation' },
     { name: 'Indiranagar', status: 'Pending Coverage Confirmation' },
@@ -75,7 +74,5 @@ export function buildWhatsAppLink(customMessage?: string): string {
   const message = encodeURIComponent(
     customMessage || BUSINESS_CONFIG.contact.whatsappDefaultMessage
   );
-  // Uses wa.me with placeholder number when unverified; when verified, opens direct WhatsApp chat.
   return `https://wa.me/${BUSINESS_CONFIG.contact.whatsappNumber}?text=${message}`;
 }
-

@@ -23,7 +23,7 @@ export function PrivacyPolicyPage() {
         subtitle="How Crown Filters handles information shared through consultations, water assessments, and launch update signups."
         breadcrumbs={breadcrumbs}
       />
-      <section className="bg-white py-14">
+      <section className="bg-transparent py-10 sm:py-14">
         <div className="mx-auto max-w-4xl space-y-6 px-4 text-sm leading-relaxed text-[#172B3A] sm:px-6 lg:px-8">
           <div className="space-y-2">
             <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
@@ -93,7 +93,7 @@ export function TermsPage() {
         subtitle="Clear terms governing website guidance, preliminary questionnaire output, and third-party brand trademarks."
         breadcrumbs={breadcrumbs}
       />
-      <section className="bg-white py-14">
+      <section className="bg-transparent py-10 sm:py-14">
         <div className="mx-auto max-w-4xl space-y-6 px-4 text-sm leading-relaxed text-[#172B3A] sm:px-6 lg:px-8">
           <div className="space-y-2">
             <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
@@ -119,11 +119,12 @@ export function TermsPage() {
           </div>
           <div className="space-y-2">
             <h2 className="font-[Manrope] text-xl font-bold text-[#073B5C]">
-              3. Business Details Pending Verification
+              3. Business Details &amp; Service Coverage
             </h2>
             <p>
-              Placeholder storefront address, contact numbers, service coverage neighborhoods, and
-              Google Business Profile references remain editable until verified directly by Crown
+              Crown Filters operates from 369/1, 4th Cross, B. Channasandra Outer Ring Road, bridge,
+              near Ramamurthy Nagar, Bengaluru, Karnataka 560043. Additional locality coverage and
+              Google Business Profile references remain editable until confirmed directly by Crown
               Filters management.
             </p>
           </div>
@@ -141,7 +142,7 @@ export function NotFoundPage() {
         description="The requested page could not be found on Crown Filters."
         canonicalPath="/404"
       />
-      <section className="flex min-h-[60vh] items-center justify-center bg-[#F3F8FA] px-4 py-20">
+      <section className="flex min-h-[60vh] items-center justify-center bg-transparent px-4 py-20">
         <div className="max-w-md rounded-xl border border-[#DCE7ED] bg-white p-8 text-center">
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1261A0]">404</p>
           <h1 className="mt-2 font-[Manrope] text-2xl font-bold text-[#073B5C]">

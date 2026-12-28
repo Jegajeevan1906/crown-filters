@@ -120,12 +120,12 @@ export function HomePage({
       />
 
       {/* 1. HERO SECTION */}
-      <section className="relative overflow-hidden border-b border-[#DCE7ED] bg-gradient-to-b from-[#F3F8FA] via-white to-white">
-        <div className="mx-auto max-w-7xl px-4 pb-16 pt-12 sm:px-6 sm:pt-16 lg:px-8 lg:pb-24 lg:pt-20">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+      <section className="relative overflow-hidden border-b border-[#DCE7ED] bg-gradient-to-b from-[#E5ECF2]/80 via-[#EEF2F6]/50 to-transparent">
+        <div className="mx-auto max-w-7xl px-4 pb-12 pt-10 sm:px-6 sm:pt-16 lg:px-8 lg:pb-24 lg:pt-20">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
               <p className="inline-flex items-center gap-2 rounded-md border border-[#DCE7ED] bg-white px-3 py-1.5 text-xs font-semibold text-[#073B5C]">
-                <span className="h-2 w-2 rounded-full bg-[#36BFD0]" />
+                <span className="h-2 w-2 shrink-0 rounded-full bg-[#36BFD0]" />
                 Not another filter seller. Your water solution partner.
               </p>
 
@@ -139,23 +139,23 @@ export function HomePage({
                 solutions that make sense.
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-3.5">
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-3.5">
                 <Link
                   to="/find-your-filter"
-                  className="inline-flex items-center gap-2 rounded-lg bg-[#073B5C] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1261A0]"
+                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-[#073B5C] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1261A0] sm:w-auto"
                 >
                   Find Your Perfect Filter
                   <ArrowRight className="h-4 w-4 text-[#80DDE5]" />
                 </Link>
                 <Link
                   to="/services"
-                  className="inline-flex items-center gap-2 rounded-lg border border-[#DCE7ED] bg-white px-6 py-3.5 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0] hover:bg-[#F3F8FA]"
+                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg border border-[#DCE7ED] bg-white px-6 py-3.5 text-sm font-semibold text-[#073B5C] transition hover:border-[#36BFD0] hover:bg-[#F3F8FA] sm:w-auto"
                 >
                   Explore Our Services
                 </Link>
               </div>
 
-              <div className="mt-8 grid grid-cols-3 gap-4 border-t border-[#DCE7ED] pt-6 text-xs">
+              <div className="mt-8 grid grid-cols-1 gap-4 border-t border-[#DCE7ED] pt-6 text-xs sm:grid-cols-3">
                 <div>
                   <p className="font-[Manrope] font-bold text-[#073B5C]">Source-First Advice</p>
                   <p className="mt-0.5 text-[#64748B]">Borewell, tanker &amp; municipal nuance</p>
@@ -178,7 +178,7 @@ export function HomePage({
                   alt="Modern domestic RO water purifier pouring clear drinking water in a sunlit Bengaluru kitchen"
                   className="aspect-[4/3] w-full object-cover"
                 />
-                <div className="flex items-center justify-between border-t border-[#DCE7ED] bg-white/95 px-5 py-3.5 backdrop-blur-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#DCE7ED] bg-white/95 px-4 py-3.5 backdrop-blur-sm sm:px-5">
                   <p className="text-xs font-medium text-[#172B3A]">
                     <span className="font-bold text-[#073B5C]">Crown Filters</span> &mdash;
                     Understand the water. Understand the need.
@@ -198,7 +198,7 @@ export function HomePage({
       </section>
 
       {/* 2. ABOUT CROWN FILTERS */}
-      <section className="bg-white py-20">
+      <section className="bg-transparent py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
@@ -271,7 +271,7 @@ export function HomePage({
       </section>
 
       {/* 3. OUR SERVICES (5 INDIVIDUAL SERVICE CARDS) */}
-      <section className="border-y border-[#DCE7ED] bg-[#F3F8FA] py-20">
+      <section className="border-y border-[#DCE7ED] bg-[#E7EEF4]/75 py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
@@ -299,7 +299,7 @@ export function HomePage({
       </section>
 
       {/* 4. FIND YOUR PERFECT WATER FILTER — INTERACTIVE QUESTIONNAIRE */}
-      <section id="find-filter-section" className="bg-white py-20">
+      <section id="find-filter-section" className="bg-transparent py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
@@ -319,7 +319,7 @@ export function HomePage({
       </section>
 
       {/* 5. WHY CROWN FILTERS */}
-      <section className="border-t border-[#DCE7ED] bg-[#F3F8FA] py-20">
+      <section className="border-t border-[#DCE7ED] bg-[#E7EEF4]/75 py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
@@ -359,7 +359,7 @@ export function HomePage({
       </section>
 
       {/* 6. HOW OUR PROCESS WORKS */}
-      <section className="border-t border-[#DCE7ED] bg-white py-20">
+      <section className="border-t border-[#DCE7ED] bg-transparent py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">
@@ -374,7 +374,7 @@ export function HomePage({
             {PROCESS_STEPS.map((step, index) => (
               <div
                 key={step.step}
-                className="relative rounded-xl border border-[#DCE7ED] bg-[#F3F8FA]/65 p-6"
+                className="relative rounded-xl border border-[#DCE7ED] bg-white p-6 shadow-sm"
               >
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold tracking-[0.14em] text-[#1261A0]">
@@ -395,7 +395,7 @@ export function HomePage({
       </section>
 
       {/* 7. WATER PURIFIER BRANDS SHOWCASE */}
-      <section className="border-t border-[#DCE7ED] bg-[#F3F8FA] py-20">
+      <section className="border-t border-[#DCE7ED] bg-[#E7EEF4]/75 py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
@@ -454,7 +454,7 @@ export function HomePage({
       </section>
 
       {/* 8. COMPONENTS & FILTRATION TECHNOLOGY PREVIEW */}
-      <section className="border-t border-[#DCE7ED] bg-white py-20">
+      <section className="border-t border-[#DCE7ED] bg-transparent py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
@@ -506,7 +506,7 @@ export function HomePage({
       </section>
 
       {/* 9. COMMERCIAL SOLUTIONS CALLOUT */}
-      <section className="border-t border-[#DCE7ED] bg-[#F3F8FA] py-16">
+      <section className="border-t border-[#DCE7ED] bg-[#E7EEF4]/75 py-14 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-8 rounded-xl border border-[#DCE7ED] bg-white p-7 sm:p-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
@@ -558,7 +558,7 @@ export function HomePage({
       <TestimonialsSection />
 
       {/* 12. THE WATER JOURNAL PREVIEW */}
-      <section className="border-t border-[#DCE7ED] bg-[#F3F8FA] py-20">
+      <section className="border-t border-[#DCE7ED] bg-[#E7EEF4]/75 py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -601,7 +601,7 @@ export function HomePage({
       </section>
 
       {/* 13. FAQ SECTION */}
-      <section className="border-t border-[#DCE7ED] bg-white py-20">
+      <section className="border-t border-[#DCE7ED] bg-transparent py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1261A0]">

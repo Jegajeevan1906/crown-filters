@@ -30,7 +30,7 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-white py-16">
+      <section className="bg-transparent py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
             <div className="space-y-5 text-base leading-relaxed text-[#172B3A] lg:col-span-7">
@@ -131,22 +131,20 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
                 </div>
               </div>
 
-              <div className="rounded-xl border border-[#DCE7ED] bg-[#F3F8FA] p-6">
+              <div className="rounded-xl border border-[#DCE7ED] bg-white p-6 shadow-sm">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#1261A0]">
                   <MapPin className="h-4 w-4" />
-                  Bengaluru Geographical Reference
+                  Bengaluru Service Base
                 </div>
                 <p className="mt-2 text-sm leading-relaxed text-[#172B3A]">
-                  Crown Filters operates from Bengaluru, Karnataka ({BUSINESS_CONFIG.address.corridorReference}
-                  ). Specific street address and confirmed locality coverage remain editable until
-                  verification.
+                  {BUSINESS_CONFIG.address.fullAddress}
                 </p>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {BUSINESS_CONFIG.bengaluruTargetAreas.map((area) => (
                     <span
                       key={area.name}
                       title={area.status}
-                      className="rounded border border-[#DCE7ED] bg-white px-2 py-1 text-[11px] font-medium text-[#64748B]"
+                      className="rounded border border-[#DCE7ED] bg-[#F3F8FA] px-2 py-1 text-[11px] font-medium text-[#64748B]"
                     >
                       {area.name}
                     </span>

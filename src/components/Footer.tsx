@@ -8,7 +8,7 @@ import { CrownLogo } from './CrownLogo';
 export function Footer() {
   return (
     <footer className="border-t border-[#DCE7ED] bg-[#073B5C] text-white">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 pb-24 pt-14 sm:px-6 sm:pb-14 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand summary */}
           <div className="lg:col-span-4">
@@ -102,11 +102,7 @@ export function Footer() {
             <ul className="mt-4 space-y-3 text-xs leading-relaxed text-[#DCE7ED]">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#36BFD0]" />
-                <span>
-                  {BUSINESS_CONFIG.address.corridorReference}
-                  <br />
-                  <span className="text-[#80DDE5]/90">{BUSINESS_CONFIG.address.line1}</span>
-                </span>
+                <span>{BUSINESS_CONFIG.address.fullAddress}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-[#36BFD0]" />
@@ -145,7 +141,7 @@ export function Footer() {
             </p>
             <p className="text-[11px] text-[#DCE7ED]/70">
               Third-party brand names and logos remain the property of their respective owners.
-              Business address and email placeholders remain editable pending final verification.
+              Business email and hours remain editable pending confirmation.
             </p>
           </div>
           <div className="flex flex-wrap gap-5 shrink-0">

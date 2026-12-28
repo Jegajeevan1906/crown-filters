@@ -111,7 +111,7 @@ export function CommercialSolutionsPage() {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-white py-16">
+      <section className="bg-transparent py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Intro + photo */}
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">

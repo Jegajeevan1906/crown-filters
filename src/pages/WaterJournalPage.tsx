@@ -57,7 +57,7 @@ export function WaterJournalPage() {
           breadcrumbs={breadcrumbs}
         />
 
-        <article className="bg-white py-14">
+        <article className="bg-transparent py-10 sm:py-14">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
             <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-[#DCE7ED] pb-4 text-xs text-[#64748B]">
               <span className="inline-flex items-center gap-1.5 font-semibold text-[#1261A0]">
@@ -181,7 +181,7 @@ export function WaterJournalPage() {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="bg-white py-16">
+      <section className="bg-transparent py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 flex flex-wrap gap-2">
             {CATEGORIES.map((cat) => (
